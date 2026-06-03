@@ -11,4 +11,38 @@ Summarize the official ScriptEngine modules and the project automation entry poi
 - https://content.helpme-codesys.com/en/ScriptingEngine/ScriptTextualObject.html
 
 ## Notes
-- Record official module names, top-level objects, and the APIs validated against HCPWorks3 here.
+- CODESYS exposes the main scripting entry points through the `scriptengine` module and also injects them into top-level script execution.
+
+## Official Entry Points
+
+### `system`
+- Scope: general CODESYS functionality
+- Noted uses: UI messages/prompts, delay/progress control, access to message memory, exit behavior
+- Phase 1 relevance: environment probing and later compiler-message collection
+
+### `projects`
+- Scope: open/create/save/close projects and navigate a unified object tree across devices, POUs, and modules
+- Noted uses: `projects.primary`, `projects.open(...)`, project traversal, export/import, compile-related project APIs
+- Phase 1 relevance: project-open flows begin in later phases, but availability is probed now
+
+### `online`
+- Scope: online controller/device/application operations
+- Noted uses: login, access-data handling, network scans, gateway management, online application creation
+- Phase 1 relevance: out of scope to execute now, but must be recorded for skill boundaries
+
+### `librarymanager`
+- Scope: library repository management and library install/remove/view operations
+- Phase 1 relevance: record capability boundary for review/build diagnostics later
+
+### `device_repository`
+- Scope: device repository handling plus import/export of device descriptions
+- Phase 1 relevance: important for device compatibility diagnosis in later phases
+
+### `modulerepository`
+- Scope: Application Composer module and repository management
+- Phase 1 relevance: mostly future-facing, but included in the official capability map
+
+## ScriptEngine Loading Rules
+- Top-level scripts get implicit access to the ScriptEngine objects.
+- Helper modules imported by those scripts must explicitly import `scriptengine` if they need CODESYS APIs.
+- Environment probes should treat entry point availability as runtime facts rather than assumptions.
