@@ -19,6 +19,8 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
   - Result: PowerShell reported the same elevation requirement and did not start HCPWorks3.
 - `cmd /c artifacts\run_inspect_environment.cmd`
   - Result: exited with code `1`; both redirected output files were created but remained empty.
+- `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --profile "HCP Works3 V1.3.0" --script "scripts\codesys\inspect_environment.py" --scriptargs "probe" --no-ui --stdout "artifacts\inspect_environment.profile.stdout.txt" --stderr "artifacts\inspect_environment.profile.stderr.txt" --timeout-seconds 120`
+  - Result: failed before launch with the same `WinError 740`, proving the blocker is not caused by omitting `--profile`.
 
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
