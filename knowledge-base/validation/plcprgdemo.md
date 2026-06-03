@@ -80,6 +80,22 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `artifacts\review.stderr.txt`
   - Result: contains the recurring log4net warning plus unresolved library-manager warnings for the same missing libraries seen in earlier phases; read-only review still exited `0`.
 
+## Phase 9 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding tests for text replacement safety and patch-and-rebuild summary error detection.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task9_patch_rebuild_elevated.ps1`
+  - Result: final validation exited `1` because the copied project build reports errors; archive, copy creation, and comment-only patch all completed first.
+- `artifacts\task9\RobotTest_task9_patch.projectarchive`
+  - Result: archive was created before applying the patch.
+- `artifacts\task9\RobotTest_task9_patch.project`
+  - Result: project copy was created through CODESYS `save_as`, then patched. The comment `Codex Task 9 validation comment` is present in the copy and absent from `PLCPrgDemo\RobotTest.project`.
+- `artifacts\task9_patch_rebuild.stdout.txt`
+  - Result: contains `patch_summary` with `changed: true`, target GUID `0766316f-7d40-4da7-96e4-c04b506caac5`, one replacement, and `patch_rebuild_summary` with `build_has_errors: true`.
+- `artifacts\task9_patch_rebuild.stderr.txt`
+  - Result: contains the recurring log4net warning, unresolved library-manager errors, build progress text, and `脚本消息: Error` null-reference build failure.
+- `python scripts\codesys\collect_build_messages.py artifacts\task9_patch_rebuild.stdout.txt artifacts\task9_patch_rebuild.stderr.txt --output artifacts\task9_patch_rebuild.normalized.jsonl`
+  - Result: exited `1`; output contains 18 normalized diagnostics.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
@@ -89,3 +105,4 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - Task 6 complete: `extract_textual_code.py` extracts declaration/implementation text to JSON artifacts and closes without saving.
 - Task 7 complete: `build_application.py` invokes the active application build and `collect_build_messages.py` normalizes build stdout/stderr into JSONL diagnostics.
 - Task 8 complete: `review_project_code.py` produces a read-only Markdown review report from extracted textual objects.
+- Task 9 complete: archive, safe textual patch to a project copy, rebuild, and diagnostic capture are implemented and validated.

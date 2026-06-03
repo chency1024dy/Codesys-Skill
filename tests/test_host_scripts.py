@@ -277,5 +277,38 @@ class ReviewProjectCodeTests(unittest.TestCase):
         self.assertIn("No findings", report)
 
 
+class PatchWorkflowTests(unittest.TestCase):
+    def test_patch_text_replaces_expected_old_text(self) -> None:
+        module = load_module("patch_textual_code", "scripts/codesys/patch_textual_code.py")
+
+        new_text, summary = module.apply_text_replacement(
+            "a := 1;\nb := 2;",
+            "a := 1;",
+            "// comment\na := 1;",
+        )
+
+        self.assertEqual(new_text, "// comment\na := 1;\nb := 2;")
+        self.assertEqual(summary["replacement_count"], 1)
+
+    def test_patch_text_requires_old_text(self) -> None:
+        module = load_module("patch_textual_code", "scripts/codesys/patch_textual_code.py")
+
+        with self.assertRaises(ValueError):
+            module.apply_text_replacement("a := 1;", "missing", "new")
+
+    def test_patch_and_rebuild_summary_reports_error_state(self) -> None:
+        module = load_module("patch_and_rebuild", "scripts/codesys/patch_and_rebuild.py")
+
+        summary = module.workflow_summary(
+            "archive.projectarchive",
+            "patched.project",
+            {"changed": True},
+            [{"severity": "Error", "message": "compile failed"}],
+        )
+
+        self.assertEqual(summary["kind"], "patch_rebuild_summary")
+        self.assertTrue(summary["build_has_errors"])
+
+
 if __name__ == "__main__":
     unittest.main()

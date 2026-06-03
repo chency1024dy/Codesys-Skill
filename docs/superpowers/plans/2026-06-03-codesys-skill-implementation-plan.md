@@ -632,7 +632,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/editing-workflows/safe-editing.md`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Write archive script**
+- [x] **Step 1: Write archive script**
 
 Implement `save_project_archive.py` to:
 
@@ -642,7 +642,7 @@ save a .projectarchive to the requested output path
 close project without modifying source project
 ```
 
-- [ ] **Step 2: Write patch script**
+- [x] **Step 2: Write patch script**
 
 Implement `patch_textual_code.py` to:
 
@@ -655,7 +655,7 @@ save as a new project path, never overwrite by default
 print changed object and replacement summary
 ```
 
-- [ ] **Step 3: Write patch-and-rebuild script**
+- [x] **Step 3: Write patch-and-rebuild script**
 
 Implement `patch_and_rebuild.py` to:
 
@@ -667,7 +667,7 @@ collect compiler messages
 print final result summary
 ```
 
-- [ ] **Step 4: Validate with a harmless metadata or comment-only change**
+- [x] **Step 4: Validate with a harmless metadata or comment-only change**
 
 Use a comment-only ST change in `PLCPrgDemo` if an editable textual object exists.
 
@@ -681,7 +681,7 @@ report states success or exact compile errors
 original project is unchanged
 ```
 
-- [ ] **Step 5: Commit patch workflow**
+- [x] **Step 5: Commit patch workflow**
 
 Run:
 

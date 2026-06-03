@@ -16,3 +16,10 @@ Describe the backup, patch, save, build, and rollback rules for modifying CODESY
 - Before any automated patch workflow, run tree/text extraction to identify the target object, archive or copy the project, patch only the copy, then run the build workflow against that copy.
 - Treat unresolved library-manager errors as environmental blockers for compile-success claims. They can still be captured as diagnostics, but a patch must not be reported as build-clean while those errors remain.
 - Never call `project.save()` on the original validation project from unattended automation. Later edit workflows should prefer archive/copy/save-as flows before rebuild.
+
+## Patch and Rebuild Workflow
+- Create a `.projectarchive` before applying any text patch.
+- Generate the editable project copy through `ScriptProject.save_as(...)` rather than raw file copying. HCPWorks3 may keep project lock metadata in copied `.project` files, while `save_as` creates a clean copy managed by the IDE.
+- Apply textual replacements only after matching an exact GUID or object path and verifying that `old_text` exists in the selected declaration or implementation.
+- Save and build the copy, never the original project. If the original project is already open in HCPWorks3, keep using read-only open plus `save_as` to avoid taking a writable lock on the original.
+- Treat build stderr and host-normalized diagnostics as authoritative when ScriptEngine message memory omits localized severity metadata.
