@@ -387,7 +387,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/logic-analysis/report-format.md`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Write project tree script**
+- [x] **Step 1: Write project tree script**
 
 Implement `analyze_project_tree.py` to:
 
@@ -402,7 +402,7 @@ emit JSON lines for object name, type, guid, parent path, and marker flags
 close project without saving
 ```
 
-- [ ] **Step 2: Run against PLCprgDemo**
+- [x] **Step 2: Run against PLCprgDemo**
 
 Run:
 
@@ -419,7 +419,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: stdout includes project object records.
 
-- [ ] **Step 3: Define report format**
+- [x] **Step 3: Define report format**
 
 Update `knowledge-base/logic-analysis/report-format.md` with sections:
 
@@ -436,7 +436,7 @@ Editable targets
 Unknown or unsupported objects
 ```
 
-- [ ] **Step 4: Commit tree analysis**
+- [x] **Step 4: Commit tree analysis**
 
 Run:
 

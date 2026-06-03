@@ -32,8 +32,21 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task4_elevated.ps1`
   - Result: after host launcher Windows command-line rendering and `inspect_environment.py` tolerance fixes, exited `0`; `artifacts/inspect_environment.stdout.txt` contains `SCRIPT_OK`, `projects available: True`, `system available: True`, and `projects.primary exists: True`.
 
+## Phase 5 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding tests for project-tree record formatting and explicit no-save project close behavior.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task5_tree_elevated.ps1`
+  - Result: first run produced complete tree JSON including an `end` record but timed out at 180 seconds while closing the project. Root cause was the script attempting `project.close()` before an explicit no-save close.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task5_tree_elevated.ps1`
+  - Result: after changing close behavior to prefer `project.close(False)`, exited `0`.
+- `artifacts\plcprgdemo_tree.stdout.txt`
+  - Result: 175 JSON lines, including project summary, active application `Application`, object records for `Device`, `Application`, `Library Manager`, `FB_RobotCtrl`, `Task Configuration`, `PRG_RobotUseCase`, device tree nodes, and final `kind: end`.
+- `artifacts\plcprgdemo_tree.stderr.txt`
+  - Result: contains the recurring log4net warning plus library-manager warnings for unresolved libraries such as `#SM3_Robotics`, `#Standard`, `#IODrvEtherCAT`, and `#hcfaPlcLib`; the analysis command still exited `0`.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
 - Task 3 complete: host launcher scripts committed and validated in dry-run mode.
 - Task 4 complete: `inspect_environment.py` is implemented and validated through HCPWorks3 ScriptEngine with elevated launch plus `--profile="HCP Works3 V1.3.0"`.
+- Task 5 complete: `analyze_project_tree.py` opens `PLCPrgDemo/RobotTest.project`, emits project/object JSON lines, closes without saving, and captures tree artifacts.

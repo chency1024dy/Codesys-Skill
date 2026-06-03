@@ -124,5 +124,50 @@ class RunCodesysScriptTests(unittest.TestCase):
         self.assertIn("--noUI", payload["command"])
 
 
+class AnalyzeProjectTreeTests(unittest.TestCase):
+    def test_build_object_record_extracts_core_fields_and_marker_flags(self) -> None:
+        module = load_module("analyze_project_tree", "scripts/codesys/analyze_project_tree.py")
+
+        class FakeObject:
+            guid = "guid-1"
+            type = "type-1"
+            is_folder = False
+            is_application = True
+            has_textual_declaration = True
+            has_textual_implementation = False
+
+            def get_name(self):
+                return "PLC_PRG"
+
+        record = module.build_object_record(FakeObject(), "Application/PLC_PRG", "Application", 2)
+
+        self.assertEqual(record["kind"], "object")
+        self.assertEqual(record["name"], "PLC_PRG")
+        self.assertEqual(record["path"], "Application/PLC_PRG")
+        self.assertEqual(record["parent_path"], "Application")
+        self.assertEqual(record["depth"], 2)
+        self.assertEqual(record["guid"], "guid-1")
+        self.assertEqual(record["type"], "type-1")
+        self.assertTrue(record["markers"]["is_application"])
+        self.assertTrue(record["markers"]["has_textual_declaration"])
+        self.assertFalse(record["markers"]["has_textual_implementation"])
+
+    def test_close_project_prefers_explicit_no_save_argument(self) -> None:
+        module = load_module("analyze_project_tree", "scripts/codesys/analyze_project_tree.py")
+
+        class FakeProject:
+            def __init__(self):
+                self.calls = []
+
+            def close(self, *args):
+                self.calls.append(args)
+
+        project = FakeProject()
+
+        module.close_project(project)
+
+        self.assertEqual(project.calls, [(False,)])
+
+
 if __name__ == "__main__":
     unittest.main()
