@@ -60,11 +60,11 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `python -m unittest tests.test_host_scripts`
   - Result: passed after adding tests for build error detection, build summaries, JSON build-message normalization, and HCPWorks3 library-error normalization.
 - `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task7_build_elevated.ps1`
-  - Result: exited `1`, which is expected for this validation project because the active application build reports errors.
+  - Result: exited `1` because the `--noUI` ScriptEngine automation path captured error-level diagnostics. A later manual HCPWorks3 IDE compile was reported clean by the user, so this artifact is treated as automation-path diagnostic evidence, not proof that the PLC application fails manual compilation.
 - `artifacts\build.stdout.txt`
   - Result: contains `kind: start`, one `kind: build_message` error from ScriptEngine message memory, `kind: build_summary` with `application: Application`, `message_count: 1`, and `has_errors: true`, plus final `kind: end`.
 - `artifacts\build.stderr.txt`
-  - Result: contains the recurring log4net warning, 13 library-manager errors for unresolved libraries including `#SM3_Robotics`, `#Standard`, `#IODrvEtherCAT`, and `#hcfaPlcLib`, two `Build: Text` progress lines, and a `脚本消息: Error` null-reference build failure.
+  - Result: contains the recurring log4net warning, 13 library-manager stderr diagnostics for libraries including `#SM3_Robotics`, `#Standard`, `#IODrvEtherCAT`, and `#hcfaPlcLib`, two `Build: Text` progress lines, and a `脚本消息: Error` null-reference automation/runtime diagnostic.
 - `python scripts\codesys\collect_build_messages.py artifacts\build.stdout.txt artifacts\build.stderr.txt --output artifacts\build_messages.normalized.jsonl`
   - Result: exited `1` because normalized messages include errors; output contains 18 JSONL records with `severity`, `message`, `object`, `line`, and `raw` fields.
 
@@ -84,15 +84,15 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `python -m unittest tests.test_host_scripts`
   - Result: passed after adding tests for text replacement safety and patch-and-rebuild summary error detection.
 - `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task9_patch_rebuild_elevated.ps1`
-  - Result: final validation exited `1` because the copied project build reports errors; archive, copy creation, and comment-only patch all completed first.
+  - Result: final validation exited `1` because the copied project hit the same `--noUI` ScriptEngine diagnostics; archive, copy creation, and comment-only patch all completed first.
 - `artifacts\task9\RobotTest_task9_patch.projectarchive`
   - Result: archive was created before applying the patch.
 - `artifacts\task9\RobotTest_task9_patch.project`
   - Result: project copy was created through CODESYS `save_as`, then patched. The comment `Codex Task 9 validation comment` is present in the copy and absent from `PLCPrgDemo\RobotTest.project`.
 - `artifacts\task9_patch_rebuild.stdout.txt`
-  - Result: contains `patch_summary` with `changed: true`, target GUID `0766316f-7d40-4da7-96e4-c04b506caac5`, one replacement, and `patch_rebuild_summary` with `build_has_errors: true`.
+  - Result: contains `patch_summary` with `changed: true`, target GUID `0766316f-7d40-4da7-96e4-c04b506caac5`, one replacement, and `patch_rebuild_summary` with `build_has_errors: true` under the conservative automation classifier.
 - `artifacts\task9_patch_rebuild.stderr.txt`
-  - Result: contains the recurring log4net warning, unresolved library-manager errors, build progress text, and `脚本消息: Error` null-reference build failure.
+  - Result: contains the recurring log4net warning, library-manager stderr diagnostics, build progress text, and `脚本消息: Error` null-reference automation/runtime diagnostic.
 - `python scripts\codesys\collect_build_messages.py artifacts\task9_patch_rebuild.stdout.txt artifacts\task9_patch_rebuild.stderr.txt --output artifacts\task9_patch_rebuild.normalized.jsonl`
   - Result: exited `1`; output contains 18 normalized diagnostics.
 
@@ -104,11 +104,11 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task10_build_broken_elevated.ps1`
   - Result: exited `1`; build failure was captured in stdout/stderr and normalized into `artifacts\task10_build_broken.normalized.jsonl`.
 - `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task10_fix_rebuild_elevated.ps1`
-  - Result: exited `1`; the controlled token was replaced with the Task 9 validation comment in `artifacts\task10\RobotTest_task10_fixed.project`, then rebuild ran and reported the same pre-existing environment/library errors.
+  - Result: exited `1`; the controlled token was replaced with the Task 9 validation comment in `artifacts\task10\RobotTest_task10_fixed.project`, then rebuild ran and reported the same `--noUI` ScriptEngine automation diagnostics.
 - `artifacts\task10\fixed_resume_motion.json`
   - Result: ScriptEngine extraction from the fixed project shows `ResumeMotion` implementation contains `// Codex Task 9 validation comment` and does not contain `THIS_IS_NOT_VALID_ST`.
 - `artifacts\task10_build_broken.normalized.jsonl` and `artifacts\task10_fix_rebuild.normalized.jsonl`
-  - Result: both contain 18 diagnostics dominated by the known unresolved library and localized null-reference build failure. HCPWorks3 stops before producing a separate ST parser diagnostic for the controlled token in this environment, so success is judged by exact patch reversal plus residual diagnostics matching the pre-existing environment blockers.
+  - Result: both contain 18 diagnostics dominated by library-manager stderr records and a localized null-reference automation/runtime diagnostic. In this `--noUI` ScriptEngine path, HCPWorks3 did not surface a separate ST parser diagnostic for the controlled token, so success is judged by exact patch reversal plus residual automation diagnostics matching the prior run.
 
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.

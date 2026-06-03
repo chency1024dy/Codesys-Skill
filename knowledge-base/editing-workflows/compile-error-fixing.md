@@ -20,8 +20,8 @@ Describe how to classify CODESYS/HCPWorks3 compiler diagnostics and run a safe f
 - Classify diagnostics into dependency, syntax/type, API/version, or environment buckets.
 - Patch the smallest exact textual range by GUID or exact path, after confirming `old_text` is present.
 - Rebuild the patched copy and compare diagnostics against the previous run.
-- If new syntax/type errors disappear but pre-existing library/environment errors remain, report the repair as applied with residual environment blockers.
+- If new syntax/type errors disappear but pre-existing noUI ScriptEngine or environment diagnostics remain, report the repair as applied with residual automation diagnostics. Do not present those residual diagnostics as manual IDE compiler failures unless the IDE build messages show the same errors.
 
 ## Validation Notes
-- `PLCPrgDemo` currently reports unresolved libraries and a localized null-reference build failure. These are treated as pre-existing environment blockers.
-- For this project, a controlled syntax-error loop is considered successful when the intentional edit is reversed, the patched copy differs from the broken copy, and normalized diagnostics no longer add a new controlled syntax-error marker beyond the pre-existing environment diagnostics.
+- `PLCPrgDemo` reports library-manager stderr records and a localized null-reference diagnostic through the elevated `--noUI` ScriptEngine automation path, while the user reported a clean manual HCPWorks3 IDE compile. Treat this as an automation-path discrepancy, not proof of PLC code compile failure.
+- For this project, a controlled syntax-error loop is considered successful when the intentional edit is reversed, the patched copy differs from the broken copy, and normalized diagnostics do not add a new controlled syntax-error marker beyond the repeated automation diagnostics.
