@@ -201,5 +201,58 @@ class ExtractTextualCodeTests(unittest.TestCase):
         self.assertIsNone(payload["implementation"])
 
 
+class BuildApplicationTests(unittest.TestCase):
+    def test_has_error_messages_detects_error_severity(self) -> None:
+        module = load_module("build_application", "scripts/codesys/build_application.py")
+
+        messages = [
+            {"severity": "Warning", "message": "library warning"},
+            {"severity": "Error", "message": "compile failed"},
+        ]
+
+        self.assertTrue(module.has_error_messages(messages))
+
+    def test_build_summary_marks_success_without_errors(self) -> None:
+        module = load_module("build_application", "scripts/codesys/build_application.py")
+
+        summary = module.build_summary("build", "Application", [{"severity": "Warning"}])
+
+        self.assertEqual(summary["kind"], "build_summary")
+        self.assertEqual(summary["action"], "build")
+        self.assertEqual(summary["application"], "Application")
+        self.assertFalse(summary["has_errors"])
+
+
+class CollectBuildMessagesTests(unittest.TestCase):
+    def test_normalize_json_build_message_line(self) -> None:
+        module = load_module("collect_build_messages", "scripts/codesys/collect_build_messages.py")
+        line = json.dumps(
+            {
+                "kind": "build_message",
+                "severity": "Error",
+                "message": "Compile failed",
+                "object": "PLC_PRG",
+                "line": 12,
+            }
+        )
+
+        messages = module.normalize_lines([line])
+
+        self.assertEqual(messages[0]["severity"], "Error")
+        self.assertEqual(messages[0]["message"], "Compile failed")
+        self.assertEqual(messages[0]["object"], "PLC_PRG")
+        self.assertEqual(messages[0]["line"], 12)
+
+    def test_normalize_hcpworks3_library_error_line(self) -> None:
+        module = load_module("collect_build_messages", "scripts/codesys/collect_build_messages.py")
+        line = "库管理器: Error: 不能打开库'#SM3_Robotics'.(原因:未将对象引用设置到对象的实例。)"
+
+        messages = module.normalize_lines([line])
+
+        self.assertEqual(messages[0]["severity"], "Error")
+        self.assertEqual(messages[0]["object"], "库管理器")
+        self.assertIn("#SM3_Robotics", messages[0]["message"])
+
+
 if __name__ == "__main__":
     unittest.main()

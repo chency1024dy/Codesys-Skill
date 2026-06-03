@@ -507,7 +507,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 - Modify: `knowledge-base/editing-workflows/safe-editing.md`
 
-- [ ] **Step 1: Write build script**
+- [x] **Step 1: Write build script**
 
 Implement `build_application.py` to:
 
@@ -521,7 +521,7 @@ return a non-zero script-level status marker if errors exist
 close project without saving unless explicitly requested
 ```
 
-- [ ] **Step 2: Run build**
+- [x] **Step 2: Run build**
 
 Run:
 
@@ -538,7 +538,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: build messages are captured and can be parsed.
 
-- [ ] **Step 3: Write message normalizer**
+- [x] **Step 3: Write message normalizer**
 
 Implement `collect_build_messages.py` to normalize captured output into:
 
@@ -552,7 +552,7 @@ Implement `collect_build_messages.py` to normalize captured output into:
 }
 ```
 
-- [ ] **Step 4: Commit build workflow**
+- [x] **Step 4: Commit build workflow**
 
 Run:
 

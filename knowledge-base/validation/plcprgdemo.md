@@ -56,6 +56,18 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `artifacts\extract_text.stderr.txt`
   - Result: contains the recurring log4net warning plus unresolved library-manager warnings for the same missing libraries seen in Phase 5; extraction still exited `0`.
 
+## Phase 7 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding tests for build error detection, build summaries, JSON build-message normalization, and HCPWorks3 library-error normalization.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task7_build_elevated.ps1`
+  - Result: exited `1`, which is expected for this validation project because the active application build reports errors.
+- `artifacts\build.stdout.txt`
+  - Result: contains `kind: start`, one `kind: build_message` error from ScriptEngine message memory, `kind: build_summary` with `application: Application`, `message_count: 1`, and `has_errors: true`, plus final `kind: end`.
+- `artifacts\build.stderr.txt`
+  - Result: contains the recurring log4net warning, 13 library-manager errors for unresolved libraries including `#SM3_Robotics`, `#Standard`, `#IODrvEtherCAT`, and `#hcfaPlcLib`, two `Build: Text` progress lines, and a `脚本消息: Error` null-reference build failure.
+- `python scripts\codesys\collect_build_messages.py artifacts\build.stdout.txt artifacts\build.stderr.txt --output artifacts\build_messages.normalized.jsonl`
+  - Result: exited `1` because normalized messages include errors; output contains 18 JSONL records with `severity`, `message`, `object`, `line`, and `raw` fields.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
@@ -63,3 +75,4 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - Task 4 complete: `inspect_environment.py` is implemented and validated through HCPWorks3 ScriptEngine with elevated launch plus `--profile="HCP Works3 V1.3.0"`.
 - Task 5 complete: `analyze_project_tree.py` opens `PLCPrgDemo/RobotTest.project`, emits project/object JSON lines, closes without saving, and captures tree artifacts.
 - Task 6 complete: `extract_textual_code.py` extracts declaration/implementation text to JSON artifacts and closes without saving.
+- Task 7 complete: `build_application.py` invokes the active application build and `collect_build_messages.py` normalizes build stdout/stderr into JSONL diagnostics.
