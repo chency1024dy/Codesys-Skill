@@ -572,7 +572,7 @@ Expected: commit succeeds.
 - Create: `scripts/codesys/review_project_code.py`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Define review rules**
+- [x] **Step 1: Define review rules**
 
 Document review checks for:
 
@@ -589,11 +589,11 @@ task cycle risks
 library dependency risks
 ```
 
-- [ ] **Step 2: Write review script**
+- [x] **Step 2: Write review script**
 
 Implement `review_project_code.py` to extract textual code and produce a read-only Markdown report. It must not save or modify the project.
 
-- [ ] **Step 3: Run review**
+- [x] **Step 3: Run review**
 
 Run:
 
@@ -610,7 +610,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: `artifacts/plcprgdemo_review.md` exists and contains findings or an explicit no-findings result.
 
-- [ ] **Step 4: Commit review workflow**
+- [x] **Step 4: Commit review workflow**
 
 Run:
 

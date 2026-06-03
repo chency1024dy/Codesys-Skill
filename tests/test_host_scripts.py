@@ -254,5 +254,28 @@ class CollectBuildMessagesTests(unittest.TestCase):
         self.assertIn("#SM3_Robotics", messages[0]["message"])
 
 
+class ReviewProjectCodeTests(unittest.TestCase):
+    def test_review_finds_direct_io_access(self) -> None:
+        module = load_module("review_project_code", "scripts/codesys/review_project_code.py")
+        payload = {
+            "name": "PLC_PRG",
+            "path": "Application/PLC_PRG",
+            "declaration": "PROGRAM PLC_PRG\nVAR\nEND_VAR",
+            "implementation": "xOut AT %QX0.0 := TRUE;",
+        }
+
+        findings = module.review_payload(payload)
+
+        self.assertTrue(any(finding["rule"] == "unsafe_direct_io_writes" for finding in findings))
+
+    def test_render_report_includes_explicit_no_findings_result(self) -> None:
+        module = load_module("review_project_code", "scripts/codesys/review_project_code.py")
+
+        report = module.render_report("Demo.project", [], [])
+
+        self.assertIn("# CODESYS Read-Only Code Review", report)
+        self.assertIn("No findings", report)
+
+
 if __name__ == "__main__":
     unittest.main()

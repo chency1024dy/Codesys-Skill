@@ -68,6 +68,18 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `python scripts\codesys\collect_build_messages.py artifacts\build.stdout.txt artifacts\build.stderr.txt --output artifacts\build_messages.normalized.jsonl`
   - Result: exited `1` because normalized messages include errors; output contains 18 JSONL records with `severity`, `message`, `object`, `line`, and `raw` fields.
 
+## Phase 8 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding tests for read-only review findings and explicit no-findings report rendering.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task8_review_elevated.ps1`
+  - Result: exited `0` using HCPWorks3 with `--profile="HCP Works3 V1.3.0"` and `--noUI`.
+- `artifacts\review.stdout.txt`
+  - Result: contains `kind: start` plus final `kind: end` with `textual_count: 129` and `finding_count: 3`.
+- `artifacts\plcprgdemo_review.md`
+  - Result: Markdown report exists and records 129 textual objects reviewed, 3 heuristic findings, and read-only close behavior.
+- `artifacts\review.stderr.txt`
+  - Result: contains the recurring log4net warning plus unresolved library-manager warnings for the same missing libraries seen in earlier phases; read-only review still exited `0`.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
@@ -76,3 +88,4 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - Task 5 complete: `analyze_project_tree.py` opens `PLCPrgDemo/RobotTest.project`, emits project/object JSON lines, closes without saving, and captures tree artifacts.
 - Task 6 complete: `extract_textual_code.py` extracts declaration/implementation text to JSON artifacts and closes without saving.
 - Task 7 complete: `build_application.py` invokes the active application build and `collect_build_messages.py` normalizes build stdout/stderr into JSONL diagnostics.
+- Task 8 complete: `review_project_code.py` produces a read-only Markdown review report from extracted textual objects.
