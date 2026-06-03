@@ -1,0 +1,6 @@
+{"kind": "start", "spec_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task10\\break_syntax_spec.json"}
+{"kind": "patch_progress", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task10\\RobotTest_task10_broken.project", "step": "opened_copy"}
+{"kind": "patch_progress", "step": "target_found", "target_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/ResumeMotion"}
+{"kind": "patch_progress", "step": "text_replaced", "target_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/ResumeMotion"}
+{"changed": true, "kind": "patch_summary", "output_project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task10\\RobotTest_task10_broken.project", "replacement": {"available_matches": 1, "new_length": 25, "old_length": 34, "replacement_count": 1}, "section": "implementation", "target_guid": "0766316f-7d40-4da7-96e4-c04b506caac5", "target_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/ResumeMotion"}
+{"changed": true, "kind": "end", "output_project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task10\\RobotTest_task10_broken.project"}

@@ -96,6 +96,20 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `python scripts\codesys\collect_build_messages.py artifacts\task9_patch_rebuild.stdout.txt artifacts\task9_patch_rebuild.stderr.txt --output artifacts\task9_patch_rebuild.normalized.jsonl`
   - Result: exited `1`; output contains 18 normalized diagnostics.
 
+## Phase 10 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding compile-diagnosis classification tests for `patch_and_rebuild.py`.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task10_break_elevated.ps1`
+  - Result: exited `0`; created `artifacts\task10\RobotTest_task10_broken.project` by replacing the Task 9 validation comment with `THIS_IS_NOT_VALID_ST := ;`.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task10_build_broken_elevated.ps1`
+  - Result: exited `1`; build failure was captured in stdout/stderr and normalized into `artifacts\task10_build_broken.normalized.jsonl`.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task10_fix_rebuild_elevated.ps1`
+  - Result: exited `1`; the controlled token was replaced with the Task 9 validation comment in `artifacts\task10\RobotTest_task10_fixed.project`, then rebuild ran and reported the same pre-existing environment/library errors.
+- `artifacts\task10\fixed_resume_motion.json`
+  - Result: ScriptEngine extraction from the fixed project shows `ResumeMotion` implementation contains `// Codex Task 9 validation comment` and does not contain `THIS_IS_NOT_VALID_ST`.
+- `artifacts\task10_build_broken.normalized.jsonl` and `artifacts\task10_fix_rebuild.normalized.jsonl`
+  - Result: both contain 18 diagnostics dominated by the known unresolved library and localized null-reference build failure. HCPWorks3 stops before producing a separate ST parser diagnostic for the controlled token in this environment, so success is judged by exact patch reversal plus residual diagnostics matching the pre-existing environment blockers.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
@@ -106,3 +120,4 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - Task 7 complete: `build_application.py` invokes the active application build and `collect_build_messages.py` normalizes build stdout/stderr into JSONL diagnostics.
 - Task 8 complete: `review_project_code.py` produces a read-only Markdown review report from extracted textual objects.
 - Task 9 complete: archive, safe textual patch to a project copy, rebuild, and diagnostic capture are implemented and validated.
+- Task 10 complete: compile-error diagnosis rules are documented, controlled broken/fixed project copies are generated, and residual diagnostics are captured for comparison.

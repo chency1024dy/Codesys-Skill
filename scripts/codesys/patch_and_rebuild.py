@@ -206,13 +206,42 @@ def normalize_severity(value):
     return text or "Unknown"
 
 
+def classify_message(message_text):
+    text = (to_jsonable(message_text) or "").lower()
+    if "cannot open library" in text or "can't open library" in text or "#sm3_" in text or "#standard" in text:
+        return "missing_library"
+    if "syntax" in text or "parse" in text or "expected" in text or "unexpected" in text:
+        return "st_syntax_error"
+    if "unknown identifier" in text or "undeclared" in text or "not defined" in text:
+        return "unknown_identifier"
+    if "type mismatch" in text or "cannot convert" in text:
+        return "type_mismatch"
+    if "duplicate" in text and "declaration" in text:
+        return "duplicate_declaration"
+    if "version" in text and ("library" in text or "device" in text):
+        return "version_mismatch"
+    if "not available" in text or "not supported" in text or "method" in text and "not found" in text:
+        return "unavailable_api"
+    if "null" in text or "object reference" in text or "log4net" in text:
+        return "script_or_environment_error"
+    return "unclassified"
+
+
+def diagnosis_counts(messages):
+    counts = {}
+    for message in messages:
+        category = message.get("diagnosis") or "unclassified"
+        counts[category] = counts.get(category, 0) + 1
+    return counts
+
+
 def normalize_text_message(raw_message):
     text = to_jsonable(raw_message) or ""
     if text.startswith("{"):
         return None
     parts = text.split(":", 2)
     if len(parts) == 3 and parts[1].strip().lower() in ("error", "warning", "info", "text"):
-        return {
+        message = {
             "kind": "build_message",
             "severity": normalize_severity(parts[1]),
             "message": parts[2].strip(),
@@ -220,10 +249,12 @@ def normalize_text_message(raw_message):
             "line": None,
             "raw": text,
         }
+        message["diagnosis"] = classify_message(message["message"])
+        return message
     severity = normalize_severity(text)
     if severity == "Unknown":
         severity = "Error"
-    return {
+    message = {
         "kind": "build_message",
         "severity": severity,
         "message": text,
@@ -231,6 +262,8 @@ def normalize_text_message(raw_message):
         "line": None,
         "raw": text,
     }
+    message["diagnosis"] = classify_message(message["message"])
+    return message
 
 
 def iter_collection(value):
@@ -273,6 +306,7 @@ def workflow_summary(archive_path, output_project_path, patch_summary, build_mes
         "patch_changed": bool(patch_summary.get("changed")),
         "build_message_count": len(build_messages),
         "build_has_errors": has_error_messages(build_messages),
+        "diagnosis_counts": diagnosis_counts(build_messages),
     }
 
 

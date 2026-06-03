@@ -309,6 +309,11 @@ class PatchWorkflowTests(unittest.TestCase):
         self.assertEqual(summary["kind"], "patch_rebuild_summary")
         self.assertTrue(summary["build_has_errors"])
 
+    def test_patch_and_rebuild_classifies_syntax_errors(self) -> None:
+        module = load_module("patch_and_rebuild", "scripts/codesys/patch_and_rebuild.py")
+
+        self.assertEqual(module.classify_message("syntax error: unexpected END_IF"), "st_syntax_error")
+
 
 if __name__ == "__main__":
     unittest.main()

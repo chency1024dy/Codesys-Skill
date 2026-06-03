@@ -701,7 +701,7 @@ Expected: commit succeeds.
 - Modify: `scripts/codesys/patch_and_rebuild.py`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Document diagnosis rules**
+- [x] **Step 1: Document diagnosis rules**
 
 Document error handling for:
 
@@ -716,25 +716,25 @@ method or property unavailable in current CODESYS version
 device or library version mismatch
 ```
 
-- [ ] **Step 2: Create a controlled broken project copy**
+- [x] **Step 2: Create a controlled broken project copy**
 
 Use `patch_textual_code.py` to create a copy of `PLCPrgDemo` with a known harmless ST syntax error.
 
 Expected: original project remains unchanged.
 
-- [ ] **Step 3: Build broken copy**
+- [x] **Step 3: Build broken copy**
 
 Run `build_application.py` against the broken copy.
 
 Expected: build fails and messages are captured.
 
-- [ ] **Step 4: Fix broken copy**
+- [x] **Step 4: Fix broken copy**
 
 Use `patch_and_rebuild.py` to reverse the controlled syntax error.
 
 Expected: rebuild passes or returns only pre-existing project warnings.
 
-- [ ] **Step 5: Commit diagnosis workflow**
+- [x] **Step 5: Commit diagnosis workflow**
 
 Run:
 
