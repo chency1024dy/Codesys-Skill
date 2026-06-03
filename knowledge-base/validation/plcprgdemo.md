@@ -12,7 +12,9 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `python scripts/host/find_codesys_install.py`
   - Result: JSON reported `C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe` with `"exists": true`.
 - `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --script "scripts\codesys\inspect_environment.py" --scriptargs "hello world" --no-ui --dry-run`
-  - Result: dry-run JSON contained `--runscript=scripts\codesys\inspect_environment.py`, `--scriptargs:hello world`, and `--noUI`.
+  - Result: initial dry-run JSON contained `--runscript=scripts\codesys\inspect_environment.py`, `--scriptargs:hello world`, and `--noUI`.
+- `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --script "scripts\codesys\inspect_environment.py" --scriptargs "hello world" --no-ui --dry-run`
+  - Result: after Task 3 launcher fixes, dry-run JSON contained `--runscript=C:\Users\CHENCHANGYI\Documents\Codex\Codesys_CLI\scripts\codesys\inspect_environment.py`, `--scriptargs:hello world`, and `--noUI`.
 - `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --script "scripts\codesys\inspect_environment.py" --scriptargs "probe" --no-ui --stdout "artifacts\inspect_environment.stdout.txt" --stderr "artifacts\inspect_environment.stderr.txt" --timeout-seconds 120`
   - Result: failed before launch with `WinError 740`, indicating elevation is required.
 - `Start-Process -FilePath HCPWorks3.exe ... -RedirectStandardOutput ... -RedirectStandardError ... -Wait`
@@ -21,9 +23,17 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
   - Result: exited with code `1`; both redirected output files were created but remained empty.
 - `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --profile "HCP Works3 V1.3.0" --script "scripts\codesys\inspect_environment.py" --scriptargs "probe" --no-ui --stdout "artifacts\inspect_environment.profile.stdout.txt" --stderr "artifacts\inspect_environment.profile.stderr.txt" --timeout-seconds 120`
   - Result: failed before launch with the same `WinError 740`, proving the blocker is not caused by omitting `--profile`.
+- `python scripts/host/run_codesys_script.py --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" --script "scripts\codesys\inspect_environment.py" --scriptargs "probe" --no-ui --stdout "artifacts\inspect_environment.stdout.txt" --stderr "artifacts\inspect_environment.stderr.txt" --timeout-seconds 120`
+  - Result: after Task 3 launcher fixes, the command still failed before launch with `WinError 740`; the emitted command now proves argument rendering is correct and the remaining blocker is elevation.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task4_elevated.ps1`
+  - Result: elevated HCPWorks3 run without `--profile` reached the executable but failed with `--noUI` requiring `--profile="profile name"`.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\probe_profile_forms.ps1`
+  - Result: `--profile="HCP Works3 V1.3.0"` was the profile form that entered ScriptEngine and printed `SCRIPT_OK`; unquoted or XML filename forms failed profile parsing.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task4_elevated.ps1`
+  - Result: after host launcher Windows command-line rendering and `inspect_environment.py` tolerance fixes, exited `0`; `artifacts/inspect_environment.stdout.txt` contains `SCRIPT_OK`, `projects available: True`, `system available: True`, and `projects.primary exists: True`.
 
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
 - Task 3 complete: host launcher scripts committed and validated in dry-run mode.
-- Task 4 partially validated: `inspect_environment.py` is implemented, but runtime verification is blocked by HCPWorks3 elevation requirements in the current session.
+- Task 4 complete: `inspect_environment.py` is implemented and validated through HCPWorks3 ScriptEngine with elevated launch plus `--profile="HCP Works3 V1.3.0"`.

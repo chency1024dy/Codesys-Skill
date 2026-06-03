@@ -1,0 +1,7 @@
+SCRIPT_OK
+sys.argv: ['C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\scripts\\codesys\\inspect_environment.py', 'probe']
+Python version: 2.7.7 (HCPWorks3.exe HCP Works3 V1.3.0, ScriptEngine.plugin 4.0.0.0)
+platform.python_implementation: unavailable (ValueError: failed to parse CPython sys.version: '2.7.7 (HCPWorks3.exe HCP Works3 V1.3.0, ScriptEngine.plugin 4.0.0.0)')
+projects available: True
+system available: True
+projects.primary exists: True

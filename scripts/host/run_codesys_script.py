@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -37,7 +38,7 @@ def build_command(args: argparse.Namespace) -> list[str]:
     script_path = str(Path(args.script).resolve())
     command = [args.exe]
     if args.profile:
-        command.append(f'--profile={args.profile}')
+        command.append(f'--profile="{args.profile}"')
     if args.additionalfolder:
         command.append(f'--additionalfolder={args.additionalfolder}')
 
@@ -50,6 +51,26 @@ def build_command(args: argparse.Namespace) -> list[str]:
     if args.trace:
         command.append("--enablescripttracing")
     return command
+
+
+def quote_windows_value(value: str) -> str:
+    return '"' + value.replace('"', r'\"') + '"'
+
+
+def build_windows_command_line(command: list[str]) -> str:
+    rendered: list[str] = [quote_windows_value(command[0])]
+    for arg in command[1:]:
+        if arg.startswith("--profile="):
+            rendered.append(arg)
+        elif arg.startswith("--additionalfolder="):
+            rendered.append("--additionalfolder=" + quote_windows_value(arg.split("=", 1)[1]))
+        elif arg.startswith("--runscript="):
+            rendered.append("--runscript=" + quote_windows_value(arg.split("=", 1)[1]))
+        elif arg.startswith("--scriptargs:"):
+            rendered.append("--scriptargs:" + quote_windows_value(arg.split(":", 1)[1]))
+        else:
+            rendered.append(arg)
+    return " ".join(rendered)
 
 
 def write_output(path_value: str | None, content: str) -> None:
@@ -77,8 +98,13 @@ def main() -> int:
         return 0
 
     try:
+        process_command = (
+            build_windows_command_line(command)
+            if os.name == "nt" and args.profile
+            else command
+        )
         completed = subprocess.run(
-            command,
+            process_command,
             capture_output=True,
             text=True,
             timeout=args.timeout_seconds,

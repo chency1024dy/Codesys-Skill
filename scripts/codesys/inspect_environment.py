@@ -12,11 +12,18 @@ def safe_hasattr(obj, name):
         return False
 
 
+def safe_call(label, func):
+    try:
+        print("{0}: {1}".format(label, func()))
+    except Exception as exc:
+        print("{0}: unavailable ({1}: {2})".format(label, type(exc).__name__, exc))
+
+
 def main():
     print("SCRIPT_OK")
     print("sys.argv: {0}".format(list(sys.argv)))
     print("Python version: {0}".format(sys.version.replace("\n", " ")))
-    print("platform.python_implementation: {0}".format(platform.python_implementation()))
+    safe_call("platform.python_implementation", platform.python_implementation)
 
     projects_available = "projects" in globals()
     system_available = "system" in globals()

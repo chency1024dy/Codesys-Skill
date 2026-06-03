@@ -59,6 +59,40 @@ class FindCodesysInstallTests(unittest.TestCase):
 
 
 class RunCodesysScriptTests(unittest.TestCase):
+    def test_build_command_quotes_profile_values_for_codesys_parser(self) -> None:
+        module = load_module("run_codesys_script", "scripts/host/run_codesys_script.py")
+        args = module.build_parser().parse_args(
+            [
+                "--exe",
+                r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+                "--profile",
+                "HCP Works3 V1.3.0",
+                "--script",
+                "scripts\\codesys\\inspect_environment.py",
+            ]
+        )
+
+        command = module.build_command(args)
+
+        self.assertIn('--profile="HCP Works3 V1.3.0"', command)
+
+    def test_build_windows_command_line_preserves_profile_quotes(self) -> None:
+        module = load_module("run_codesys_script", "scripts/host/run_codesys_script.py")
+        command = [
+            r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+            '--profile="HCP Works3 V1.3.0"',
+            r"--runscript=C:\Users\CHENCHANGYI\Documents\Codex\Codesys_CLI\scripts\codesys\inspect_environment.py",
+            "--scriptargs:hello world",
+            "--noUI",
+        ]
+
+        command_line = module.build_windows_command_line(command)
+
+        self.assertIn('"C:\\Program Files\\HCPWorks3_V1.3.0\\CODESYS\\Common\\HCPWorks3.exe"', command_line)
+        self.assertIn('--profile="HCP Works3 V1.3.0"', command_line)
+        self.assertIn('--runscript="C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\scripts\\codesys\\inspect_environment.py"', command_line)
+        self.assertIn('--scriptargs:"hello world"', command_line)
+
     def test_dry_run_emits_absolute_runscript_path(self) -> None:
         script_path = REPO_ROOT / "scripts" / "host" / "run_codesys_script.py"
         relative_target = Path("scripts") / "codesys" / "inspect_environment.py"

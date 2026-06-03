@@ -325,7 +325,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/hcpworks3/environment.md`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Write `inspect_environment.py`**
+- [x] **Step 1: Write `inspect_environment.py`**
 
 The script must run inside ScriptEngine and print:
 
@@ -338,7 +338,7 @@ whether system is available
 whether projects.primary exists
 ```
 
-- [ ] **Step 2: Run through HCPWorks3**
+- [x] **Step 2: Run through HCPWorks3**
 
 Run:
 
@@ -355,7 +355,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: stdout contains `SCRIPT_OK`.
 
-- [ ] **Step 3: Document environment findings**
+- [x] **Step 3: Document environment findings**
 
 Update `knowledge-base/hcpworks3/environment.md` with:
 
@@ -367,7 +367,7 @@ Any required profile
 Observed stdout/stderr behavior
 ```
 
-- [ ] **Step 4: Commit environment probe**
+- [x] **Step 4: Commit environment probe**
 
 Run:
 
