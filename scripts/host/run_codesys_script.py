@@ -34,13 +34,14 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def build_command(args: argparse.Namespace) -> list[str]:
+    script_path = str(Path(args.script).resolve())
     command = [args.exe]
     if args.profile:
         command.append(f'--profile={args.profile}')
     if args.additionalfolder:
         command.append(f'--additionalfolder={args.additionalfolder}')
 
-    command.append(f'--runscript={args.script}')
+    command.append(f'--runscript={script_path}')
 
     if args.scriptargs is not None:
         command.append(f'--scriptargs:{args.scriptargs}')

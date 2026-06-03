@@ -1,0 +1,94 @@
+from __future__ import annotations
+
+import importlib.util
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def load_module(name: str, relative_path: str):
+    module_path = REPO_ROOT / relative_path
+    spec = importlib.util.spec_from_file_location(name, module_path)
+    module = importlib.util.module_from_spec(spec)
+    assert spec and spec.loader
+    spec.loader.exec_module(module)
+    return module
+
+
+class FindCodesysInstallTests(unittest.TestCase):
+    def test_iter_installations_reports_hcpworks3_and_standard_install(self) -> None:
+        module = load_module("find_codesys_install", "scripts/host/find_codesys_install.py")
+
+        hcpworks3_exe = Path(r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe")
+        standard_root = Path(r"C:\Program Files\CODESYS 3.5.17.0")
+        standard_exe = standard_root / "CODESYS" / "Common" / "CODESYS.exe"
+
+        def fake_exists(path: Path) -> bool:
+            return path in {
+                Path(r"C:\Program Files"),
+                Path(r"C:\Program Files (x86)"),
+                hcpworks3_exe,
+                standard_exe,
+            }
+
+        def fake_glob(path: Path, pattern: str):
+            if path == Path(r"C:\Program Files") and pattern == "CODESYS*":
+                return [standard_root]
+            return []
+
+        with mock.patch.object(module.Path, "exists", autospec=True, side_effect=fake_exists):
+            with mock.patch.object(module.Path, "glob", autospec=True, side_effect=fake_glob):
+                installations = module.iter_installations()
+
+        self.assertEqual(installations[0]["kind"], "hcpworks3")
+        self.assertTrue(installations[0]["exists"])
+        self.assertIn(
+            {
+                "kind": "codesys",
+                "exe": str(standard_exe),
+                "exists": True,
+            },
+            installations,
+        )
+
+
+class RunCodesysScriptTests(unittest.TestCase):
+    def test_dry_run_emits_absolute_runscript_path(self) -> None:
+        script_path = REPO_ROOT / "scripts" / "host" / "run_codesys_script.py"
+        relative_target = Path("scripts") / "codesys" / "inspect_environment.py"
+        expected_target = str((REPO_ROOT / relative_target).resolve())
+
+        completed = subprocess.run(
+            [
+                sys.executable,
+                str(script_path),
+                "--exe",
+                r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+                "--script",
+                str(relative_target),
+                "--scriptargs",
+                "hello world",
+                "--no-ui",
+                "--dry-run",
+            ],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+
+        self.assertEqual(completed.returncode, 0, completed.stderr)
+        payload = json.loads(completed.stdout)
+        self.assertIn(f"--runscript={expected_target}", payload["command"])
+        self.assertIn("--scriptargs:hello world", payload["command"])
+        self.assertIn("--noUI", payload["command"])
+
+
+if __name__ == "__main__":
+    unittest.main()

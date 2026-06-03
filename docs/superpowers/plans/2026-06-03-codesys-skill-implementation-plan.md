@@ -79,7 +79,7 @@
 - Create: `knowledge-base/editing-workflows/safe-editing.md`
 - Create: `knowledge-base/skill-prep/codesys-skill-scope.md`
 
-- [ ] **Step 1: Create directories**
+- [x] **Step 1: Create directories**
 
 Run:
 
@@ -98,7 +98,7 @@ New-Item -ItemType Directory -Force `
 
 Expected: directories are created without errors.
 
-- [ ] **Step 2: Create source note files**
+- [x] **Step 2: Create source note files**
 
 Create the files listed above with headings and source links. Include these official source URLs:
 
@@ -112,7 +112,7 @@ https://content.helpme-codesys.com/en/ScriptingEngine/ScriptApplication.html
 https://content.helpme-codesys.com/en/ScriptingEngine/ScriptTextualObject.html
 ```
 
-- [ ] **Step 3: Commit skeleton**
+- [x] **Step 3: Commit skeleton**
 
 Run:
 
@@ -134,7 +134,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/scripting/scriptengine-entrypoints.md`
 - Modify: `knowledge-base/version-matrix/api-compatibility.md`
 
-- [ ] **Step 1: Document CLI options**
+- [x] **Step 1: Document CLI options**
 
 Add official option entries for:
 
@@ -160,7 +160,7 @@ Add official option entries for:
 
 Each entry must include purpose, syntax, when to use, and risks.
 
-- [ ] **Step 2: Document official launch templates**
+- [x] **Step 2: Document official launch templates**
 
 Add these templates:
 
@@ -179,7 +179,7 @@ Add these templates:
   --noUI
 ```
 
-- [ ] **Step 3: Document ScriptEngine entry points**
+- [x] **Step 3: Document ScriptEngine entry points**
 
 Record that scripts can use:
 
@@ -192,7 +192,7 @@ device_repository: device descriptions
 modulerepository: Application Composer modules
 ```
 
-- [ ] **Step 4: Document API compatibility**
+- [x] **Step 4: Document API compatibility**
 
 Add rows for:
 
@@ -218,7 +218,7 @@ ScriptTextDocument.replace
 ScriptTextDocument.replace_line
 ```
 
-- [ ] **Step 5: Commit reference docs**
+- [x] **Step 5: Commit reference docs**
 
 Run:
 
@@ -237,7 +237,7 @@ Expected: commit succeeds.
 - Create: `scripts/host/find_codesys_install.py`
 - Create: `scripts/host/run_codesys_script.py`
 
-- [ ] **Step 1: Write `find_codesys_install.py`**
+- [x] **Step 1: Write `find_codesys_install.py`**
 
 Implement a Python 3 script that checks:
 
@@ -261,7 +261,7 @@ Output JSON:
 }
 ```
 
-- [ ] **Step 2: Run install detection**
+- [x] **Step 2: Run install detection**
 
 Run:
 
@@ -271,7 +271,7 @@ python scripts/host/find_codesys_install.py
 
 Expected: JSON includes the HCPWorks3 executable path with `exists: true`.
 
-- [ ] **Step 3: Write `run_codesys_script.py`**
+- [x] **Step 3: Write `run_codesys_script.py`**
 
 Implement arguments:
 
@@ -290,7 +290,7 @@ Implement arguments:
 
 The script must call the executable as an argument list, not a shell-built string.
 
-- [ ] **Step 4: Validate argument rendering with a dry run**
+- [x] **Step 4: Validate argument rendering with a dry run**
 
 Add `--dry-run` support and run:
 
@@ -305,7 +305,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: printed JSON command array includes `--runscript`, `--scriptargs`, and `--noUI`.
 
-- [ ] **Step 5: Commit host scripts**
+- [x] **Step 5: Commit host scripts**
 
 Run:
 
@@ -928,4 +928,3 @@ Expected: commit succeeds.
 - Do not overwrite original PLC projects during development or validation.
 - Prefer project archives and saved project copies for every modifying operation.
 - Commit after every task that produces a working, validated increment.
-
