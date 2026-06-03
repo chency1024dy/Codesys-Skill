@@ -50,3 +50,9 @@ Catalog supported official command-line options, usage templates, and execution 
 | `--skipunlicensedplugins` | Skip loading unlicensed components without prompting. | `--skipunlicensedplugins` | Use in unattended automation where plugin prompts would block. | Missing plugins may remove required project capabilities and produce incomplete environments. |
 | `--enableEventLog` | Log command executions to the Windows Event Log. | `--enableEventLog="CommandManager"` | Useful for auditing or difficult startup diagnostics. | First use may require admin rights; writes machine-level logs outside the repo. |
 | `--ForceDisconnectAfterInactivity` | Override the controller disconnect timeout for the current session. | `--ForceDisconnectAfterInactivity="<seconds>"` | Use for long-running online sessions that need deterministic timeout behavior. | Session-scoped override can alter online behavior; `0` disables auto-disconnect, while valid nonzero values are `10..10800`. |
+
+## Launcher Rules Derived from the Official Docs
+- Keep `--profile` before `--additionalfolder` when both are present so the selected instance is unambiguous.
+- Pass `--scriptargs:'...'` as one argument payload from the host wrapper; do not let PowerShell split user arguments before CODESYS receives them.
+- Reserve `--compare` and its ignore flags for dedicated comparison workflows, not mixed with ScriptEngine runs.
+- Prefer `--noUI` for scripted runs and enable `--enablescripttracing` only during diagnosis because trace output increases parsing noise.

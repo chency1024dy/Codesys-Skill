@@ -46,3 +46,21 @@ Summarize the official ScriptEngine modules and the project automation entry poi
 - Top-level scripts get implicit access to the ScriptEngine objects.
 - Helper modules imported by those scripts must explicitly import `scriptengine` if they need CODESYS APIs.
 - Environment probes should treat entry point availability as runtime facts rather than assumptions.
+
+## Entry Point to Workflow Mapping
+- `system`
+  - Environment probe output
+  - Compiler message collection after build/rebuild
+  - Exit-state signaling for automation runs
+- `projects`
+  - Open/close target `.project` or `.projectarchive`
+  - Traverse tree objects and locate applications, POUs, GVLs, and textual objects
+  - Save copies or archives for safe editing workflows
+- `online`
+  - Future login/gateway workflows only after offline automation is stable
+- `librarymanager`
+  - Later diagnosis of missing or mismatched library references
+- `device_repository`
+  - Later diagnosis of unresolved or incompatible device descriptions
+- `modulerepository`
+  - Record as supported capability boundary, but do not make it a dependency for core project analysis

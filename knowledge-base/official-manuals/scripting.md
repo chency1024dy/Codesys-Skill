@@ -29,6 +29,13 @@ Working notes sourced from the official CODESYS Scripting and ScriptEngine manua
 - `ScriptTextualObjectMarker`: textual declaration and implementation capability checks
 - `ScriptTextDocument`: text read/replace primitives for controlled edits
 
+## Official Constraints Worth Preserving
+- Top-level scripts receive implicit ScriptEngine objects, but imported helper modules do not; helpers must import `scriptengine` explicitly if they need CODESYS APIs.
+- `ScriptApplication.build()`, `clean()`, `generate_code()`, and `rebuild()` operate only on applications in the primary project and require message inspection through `system.get_messages()` or `system.get_message_objects()` to detect diagnostics.
+- `ScriptProject.save_as()` is the safer persistence primitive for this skill because it preserves copy-based editing, while `save()` targets the original project path directly.
+- `ScriptProject.export_xml(..., declarations_as_plaintext=True)` is a useful loss-reduction option, but PLCopenXML is still not treated as fully lossless for round-trip editing.
+- `ScriptTextDocument.replace(...)` has multiple overloads; call sites should pass keyword arguments explicitly to avoid ambiguous offset/line overload selection.
+
 ## Validation Follow-Up
 - Confirm which of the documented APIs are present and callable in HCPWorks3 V1.3.0.
 - Record any compatibility gaps in the version matrix before using version-specific methods in later phases.
