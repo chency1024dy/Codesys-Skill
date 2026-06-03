@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "3a75d723-0b89-4a52-b41d-a1e557832453", 
+  "implementation": "EStopActive := _xEmergencyStop;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/EStopActive", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/EStopActive/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

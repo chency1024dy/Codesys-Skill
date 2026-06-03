@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY IsAutoMode : BOOL\n", 
+  "guid": "4ee025b7-c637-4bee-abfc-f8336280037e", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "IsAutoMode", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/IsAutoMode", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

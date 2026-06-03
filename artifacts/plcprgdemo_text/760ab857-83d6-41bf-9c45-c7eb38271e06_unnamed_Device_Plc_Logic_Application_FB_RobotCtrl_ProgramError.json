@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramError : BOOL\n", 
+  "guid": "760ab857-83d6-41bf-9c45-c7eb38271e06", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "ProgramError", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramError", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

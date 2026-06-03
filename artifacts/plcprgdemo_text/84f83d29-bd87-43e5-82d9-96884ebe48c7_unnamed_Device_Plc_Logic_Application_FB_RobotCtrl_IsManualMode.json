@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY IsManualMode : BOOL\n", 
+  "guid": "84f83d29-bd87-43e5-82d9-96884ebe48c7", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "IsManualMode", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/IsManualMode", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

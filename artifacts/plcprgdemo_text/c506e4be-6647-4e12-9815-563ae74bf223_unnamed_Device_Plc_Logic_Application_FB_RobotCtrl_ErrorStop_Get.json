@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "c506e4be-6647-4e12-9815-563ae74bf223", 
+  "implementation": "ErrorStop := fbGetGroupStatus.GroupErrorStop;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorStop", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorStop/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

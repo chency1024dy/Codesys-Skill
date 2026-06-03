@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ErrorID : DWORD\n", 
+  "guid": "c22d09e4-70b7-483d-a7c5-92eaedd0a93d", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "ErrorID", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorID", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

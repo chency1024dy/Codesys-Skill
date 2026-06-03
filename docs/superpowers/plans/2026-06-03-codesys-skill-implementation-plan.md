@@ -456,7 +456,7 @@ Expected: commit succeeds.
 - Modify: `knowledge-base/project-model/textual-objects.md`
 - Modify: `knowledge-base/validation/plcprgdemo.md`
 
-- [ ] **Step 1: Write extraction script**
+- [x] **Step 1: Write extraction script**
 
 Implement `extract_textual_code.py` to:
 
@@ -469,7 +469,7 @@ write one JSON file per object under an output directory passed in sys.argv
 close project without saving
 ```
 
-- [ ] **Step 2: Run extraction**
+- [x] **Step 2: Run extraction**
 
 Run:
 
@@ -486,7 +486,7 @@ python scripts/host/run_codesys_script.py `
 
 Expected: `artifacts/plcprgdemo_text` contains extracted textual object JSON files.
 
-- [ ] **Step 3: Commit extraction**
+- [x] **Step 3: Commit extraction**
 
 Run:
 

@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY MCSActPos : ARRAY[0..(SMC_RCNST.MAX_AXES - 1)] OF LREAL\n", 
+  "guid": "a2021e9b-7481-4e94-b5aa-c4b74d8e5952", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "MCSActPos", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e/MCSActPos", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ClearError : BOOL\n", 
+  "guid": "fa137c64-c8c0-4685-a7ba-bd73bb4a2fc1", 
+  "implementation": "IF NOT _xEmergencyStop THEN\n\t_xResetRequest := _xAnyError OR fbGetGroupStatus.GroupErrorStop;\n\t_xApplyDynLimitsError := FALSE;\n\t_udiDynLimitErrorID := UDINT#0;\n\t_xModeChangeDenied := FALSE;\n\t_udiModeErrorID := UDINT#0;\nEND_IF;\n\nClearError := _xResetRequest OR fbGroupRst.Busy;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "ClearError", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u590d\u4f4d", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u590d\u4f4d/ClearError", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

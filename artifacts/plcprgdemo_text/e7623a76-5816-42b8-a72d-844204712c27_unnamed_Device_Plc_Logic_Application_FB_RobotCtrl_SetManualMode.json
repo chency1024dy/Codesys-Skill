@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetManualMode : BOOL\n", 
+  "guid": "e7623a76-5816-42b8-a72d-844204712c27", 
+  "implementation": "SetManualMode := SetMode(iMode := INT#0);", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "SetManualMode", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f/SetManualMode", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

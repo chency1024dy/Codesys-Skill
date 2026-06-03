@@ -44,9 +44,22 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `artifacts\plcprgdemo_tree.stderr.txt`
   - Result: contains the recurring log4net warning plus library-manager warnings for unresolved libraries such as `#SM3_Robotics`, `#Standard`, `#IODrvEtherCAT`, and `#hcfaPlcLib`; the analysis command still exited `0`.
 
+## Phase 6 Log
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed after adding tests for textual extraction filename sanitization and extracted payload shape.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task6_extract_elevated.ps1`
+  - Result: exited `0` using HCPWorks3 with `--profile="HCP Works3 V1.3.0"` and `--noUI`.
+- `artifacts\extract_text.stdout.txt`
+  - Result: contains 129 `kind: extracted` records plus a final `kind: end` record with `extracted_count: 129`.
+- `artifacts\plcprgdemo_text`
+  - Result: contains 129 textual object JSON files, including `FB_RobotCtrl`, methods, properties, and `PRG_RobotUseCase`.
+- `artifacts\extract_text.stderr.txt`
+  - Result: contains the recurring log4net warning plus unresolved library-manager warnings for the same missing libraries seen in Phase 5; extraction still exited `0`.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
 - Task 3 complete: host launcher scripts committed and validated in dry-run mode.
 - Task 4 complete: `inspect_environment.py` is implemented and validated through HCPWorks3 ScriptEngine with elevated launch plus `--profile="HCP Works3 V1.3.0"`.
 - Task 5 complete: `analyze_project_tree.py` opens `PLCPrgDemo/RobotTest.project`, emits project/object JSON lines, closes without saving, and captures tree artifacts.
+- Task 6 complete: `extract_textual_code.py` extracts declaration/implementation text to JSON artifacts and closes without saving.

@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "af01f28c-8cdb-43ae-891c-b0e4a71b1328", 
+  "implementation": "Moving := fbGetGroupStatus.GroupMoving;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Moving", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Moving/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

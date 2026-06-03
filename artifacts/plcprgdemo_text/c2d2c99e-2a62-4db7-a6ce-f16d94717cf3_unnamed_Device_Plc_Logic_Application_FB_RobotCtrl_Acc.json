@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Acc : REAL\n", 
+  "guid": "c2d2c99e-2a62-4db7-a6ce-f16d94717cf3", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "Acc", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570/Acc", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

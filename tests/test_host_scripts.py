@@ -169,5 +169,37 @@ class AnalyzeProjectTreeTests(unittest.TestCase):
         self.assertEqual(project.calls, [(False,)])
 
 
+class ExtractTextualCodeTests(unittest.TestCase):
+    def test_safe_filename_uses_guid_and_sanitized_path(self) -> None:
+        module = load_module("extract_textual_code", "scripts/codesys/extract_textual_code.py")
+
+        filename = module.safe_filename("Device/Application/FB_RobotCtrl", "abc-123")
+
+        self.assertEqual(filename, "abc-123_Device_Application_FB_RobotCtrl.json")
+
+    def test_textual_payload_includes_available_documents(self) -> None:
+        module = load_module("extract_textual_code", "scripts/codesys/extract_textual_code.py")
+
+        class Document:
+            text = "PROGRAM PLC_PRG\nEND_PROGRAM"
+
+        class FakeObject:
+            guid = "guid-1"
+            type = "type-1"
+            has_textual_declaration = True
+            has_textual_implementation = False
+            textual_declaration = Document()
+
+            def get_name(self):
+                return "PLC_PRG"
+
+        payload = module.build_textual_payload(FakeObject(), "Application/PLC_PRG", "Application")
+
+        self.assertEqual(payload["name"], "PLC_PRG")
+        self.assertEqual(payload["path"], "Application/PLC_PRG")
+        self.assertEqual(payload["declaration"], "PROGRAM PLC_PRG\nEND_PROGRAM")
+        self.assertIsNone(payload["implementation"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramIndex : INT\n", 
+  "guid": "f3d6a477-954b-45a9-a191-dba227c4a043", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "ProgramIndex", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramIndex", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY GroupJerkFactor : LREAL\n", 
+  "guid": "c8f9f883-24d2-497e-bc5f-f2cd0d0d892c", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "GroupJerkFactor", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupJerkFactor", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

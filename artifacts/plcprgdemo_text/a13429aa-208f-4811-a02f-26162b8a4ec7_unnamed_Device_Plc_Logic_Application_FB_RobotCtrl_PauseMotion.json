@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD PauseMotion : BOOL\n", 
+  "guid": "a13429aa-208f-4811-a02f-26162b8a4ec7", 
+  "implementation": "_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xLinearRequest := FALSE;\n_xResumeRequest := FALSE;\n\nIF NOT _xCommandLocked AND (_xMotionCommandActive OR _xProgramActive) THEN\n\t_xPauseRequest := TRUE;\nEND_IF;\n\nPauseMotion := _xPauseRequest OR fbGroupInterrupt.Busy;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "PauseMotion", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/PauseMotion", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

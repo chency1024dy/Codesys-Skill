@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "573ea672-5b2b-4d1e-a548-d4527670cd91", 
+  "implementation": "Standby := fbGetGroupStatus.GroupStandby;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Standby", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Standby/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

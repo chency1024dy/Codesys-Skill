@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "0cf046fb-ccc8-4fd3-81fc-a59b61db56a2", 
+  "implementation": "ProgramActive := _xProgramActive;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramActive", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramActive/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

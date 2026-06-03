@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Stopping : BOOL\n", 
+  "guid": "71392d64-813d-4df8-8f74-ef62559622f2", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "Stopping", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Stopping", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

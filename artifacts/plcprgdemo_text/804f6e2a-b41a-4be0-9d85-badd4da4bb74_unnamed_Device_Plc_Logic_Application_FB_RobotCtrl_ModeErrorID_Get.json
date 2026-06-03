@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "804f6e2a-b41a-4be0-9d85-badd4da4bb74", 
+  "implementation": "ModeErrorID := _udiModeErrorID;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/ModeErrorID", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/ModeErrorID/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

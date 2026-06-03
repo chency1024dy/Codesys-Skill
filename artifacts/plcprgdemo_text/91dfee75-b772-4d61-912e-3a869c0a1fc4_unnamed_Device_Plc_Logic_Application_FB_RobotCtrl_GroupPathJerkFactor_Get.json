@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "91dfee75-b772-4d61-912e-3a869c0a1fc4", 
+  "implementation": "GroupPathJerkFactor := _lrGroupPathJerkFactor;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupPathJerkFactor", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupPathJerkFactor/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

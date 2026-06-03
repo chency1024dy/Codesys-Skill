@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY GroupPathJerkFactor : LREAL\n", 
+  "guid": "a211b813-9c7e-4667-a51a-a291eb3f538b", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "GroupPathJerkFactor", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupPathJerkFactor", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

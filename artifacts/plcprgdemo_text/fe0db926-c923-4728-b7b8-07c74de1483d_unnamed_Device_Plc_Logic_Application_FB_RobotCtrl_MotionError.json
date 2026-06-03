@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY MotionError : BOOL\n", 
+  "guid": "fe0db926-c923-4728-b7b8-07c74de1483d", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "MotionError", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/MotionError", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

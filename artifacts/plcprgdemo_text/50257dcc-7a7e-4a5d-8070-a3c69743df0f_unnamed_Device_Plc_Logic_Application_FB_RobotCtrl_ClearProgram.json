@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ClearProgram\n", 
+  "guid": "50257dcc-7a7e-4a5d-8070-a3c69743df0f", 
+  "implementation": "_iProgramCount := INT#0;\n_iProgramIndex := INT#0;\n_xProgramRun := FALSE;\n_xProgramActive := FALSE;\n_xProgramDone := FALSE;\n_xProgramError := FALSE;\n_udiProgramErrorID := UDINT#0;\n_xProgramSegmentBusy := FALSE;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "ClearProgram", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f/ClearProgram", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

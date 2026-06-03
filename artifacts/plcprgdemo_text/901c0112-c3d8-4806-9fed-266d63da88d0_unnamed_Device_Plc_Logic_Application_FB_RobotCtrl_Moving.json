@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Moving : BOOL\n", 
+  "guid": "901c0112-c3d8-4806-9fed-266d63da88d0", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "Moving", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Moving", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD PowerOn\n", 
+  "guid": "7c819b4e-9972-4e6b-8c5a-becaccc5959f", 
+  "implementation": "_xPowerRequest := TRUE;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "PowerOn", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7535\u6e90", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7535\u6e90/PowerOn", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

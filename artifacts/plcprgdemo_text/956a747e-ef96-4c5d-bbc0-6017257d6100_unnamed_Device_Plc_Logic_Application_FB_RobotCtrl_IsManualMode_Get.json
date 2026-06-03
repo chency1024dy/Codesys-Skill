@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "956a747e-ef96-4c5d-bbc0-6017257d6100", 
+  "implementation": "IsManualMode := (_iMode = INT#0);", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/IsManualMode", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/IsManualMode/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

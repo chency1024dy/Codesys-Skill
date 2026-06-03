@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "9430cfed-0e7a-4c6a-b169-5456e8228f32", 
+  "implementation": "_rDec := Dec;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Set", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570/Dec", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570/Dec/Set", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

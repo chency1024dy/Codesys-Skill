@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "ea896fda-d893-4d70-87f3-7fe1914ede35", 
+  "implementation": "ProgramError := _xProgramError;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramError", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramError/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

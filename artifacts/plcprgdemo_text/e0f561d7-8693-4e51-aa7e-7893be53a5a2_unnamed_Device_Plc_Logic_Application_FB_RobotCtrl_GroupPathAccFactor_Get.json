@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "e0f561d7-8693-4e51-aa7e-7893be53a5a2", 
+  "implementation": "GroupPathAccFactor := _lrGroupPathAccFactor;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupPathAccFactor", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupPathAccFactor/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

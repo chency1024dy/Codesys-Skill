@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetAutoMode : BOOL\n", 
+  "guid": "a9d93f66-d280-4a1e-97f7-d55143e42ca2", 
+  "implementation": "SetAutoMode := SetMode(iMode := INT#1);", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "SetAutoMode", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f/SetAutoMode", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

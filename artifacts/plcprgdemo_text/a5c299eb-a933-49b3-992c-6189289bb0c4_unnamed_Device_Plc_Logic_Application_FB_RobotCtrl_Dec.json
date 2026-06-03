@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Dec : REAL\n", 
+  "guid": "a5c299eb-a933-49b3-992c-6189289bb0c4", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "Dec", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u53c2\u6570/Dec", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

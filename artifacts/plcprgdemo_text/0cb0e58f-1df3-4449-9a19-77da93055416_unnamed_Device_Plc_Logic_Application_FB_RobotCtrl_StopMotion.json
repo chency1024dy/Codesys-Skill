@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD StopMotion : BOOL\n", 
+  "guid": "0cb0e58f-1df3-4449-9a19-77da93055416", 
+  "implementation": "_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xLinearRequest := FALSE;\n_xPauseRequest := FALSE;\n_xResumeRequest := FALSE;\n\n_xProgramRun := FALSE;\n_xProgramActive := FALSE;\n_xProgramSegmentBusy := FALSE;\n_xStopRequest := TRUE;\nStopMotion := _xStopRequest OR fbGroupStop.Busy;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "StopMotion", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168/StopMotion", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

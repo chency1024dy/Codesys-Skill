@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "6c86ca36-3e1c-443c-9704-08138b0e0c53", 
+  "implementation": "GroupVelFactor := _lrGroupVelFactor;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupVelFactor", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupVelFactor/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

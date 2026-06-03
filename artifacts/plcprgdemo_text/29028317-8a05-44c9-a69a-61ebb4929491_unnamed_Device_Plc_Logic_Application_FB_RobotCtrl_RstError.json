@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD RstError\nVAR\n\t_xRstExec: BOOL;\nEND_VAR\n", 
+  "guid": "29028317-8a05-44c9-a69a-61ebb4929491", 
+  "implementation": "_xRstExec := _xAnyError OR fbGetGroupStatus.GroupErrorStop;\n\n_xResetRequest := _xRstExec;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "RstError", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u590d\u4f4d", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u590d\u4f4d/RstError", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

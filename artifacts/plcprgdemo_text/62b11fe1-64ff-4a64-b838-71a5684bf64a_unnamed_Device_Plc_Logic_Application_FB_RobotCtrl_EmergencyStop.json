@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD EmergencyStop : BOOL\n", 
+  "guid": "62b11fe1-64ff-4a64-b838-71a5684bf64a", 
+  "implementation": "_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xLinearRequest := FALSE;\n_xPauseRequest := FALSE;\n_xResumeRequest := FALSE;\n\n_xProgramRun := FALSE;\n_xProgramActive := FALSE;\n_xProgramSegmentBusy := FALSE;\n_xStopRequest := TRUE;\n_xEmergencyStop := TRUE;\nEmergencyStop := _xEmergencyStop;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "EmergencyStop", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168/EmergencyStop", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

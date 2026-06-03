@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD PauseProgram : BOOL\n", 
+  "guid": "a2a9fa2f-1bc2-42cb-82af-05d8582bd36d", 
+  "implementation": "IF _xProgramActive THEN\n\t_xProgramRun := FALSE;\n\tPauseProgram := PauseMotion();\nELSE\n\tPauseProgram := FALSE;\nEND_IF;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "PauseProgram", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f/PauseProgram", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

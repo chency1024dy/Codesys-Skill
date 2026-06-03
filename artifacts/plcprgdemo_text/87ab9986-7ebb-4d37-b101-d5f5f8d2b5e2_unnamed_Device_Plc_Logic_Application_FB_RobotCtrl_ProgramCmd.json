@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramCmd : INT\n", 
+  "guid": "87ab9986-7ebb-4d37-b101-d5f5f8d2b5e2", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "ProgramCmd", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5/ProgramCmd", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

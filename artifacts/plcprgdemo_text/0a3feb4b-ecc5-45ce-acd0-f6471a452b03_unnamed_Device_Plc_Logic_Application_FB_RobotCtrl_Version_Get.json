@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "0a3feb4b-ecc5-45ce-acd0-f6471a452b03", 
+  "implementation": "Version := '1.0.1';", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/Version", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/Version/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

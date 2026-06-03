@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "acdd883f-2b25-4645-89ba-847d59fdf70c", 
+  "implementation": "DynLimitErrorID := _udiDynLimitErrorID;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/DynLimitErrorID", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/DynLimitErrorID/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

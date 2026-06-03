@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ClearEmergencyStop : BOOL\n", 
+  "guid": "67a0f005-d2eb-454b-8a81-bc7eab9433e8", 
+  "implementation": "IF fbGroupStop.Done OR NOT fbGroupStop.Busy THEN\n\t_xEmergencyStop := FALSE;\n\t_xStopRequest := FALSE;\nEND_IF;\n\nClearEmergencyStop := NOT _xEmergencyStop;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "ClearEmergencyStop", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5b89\u5168/ClearEmergencyStop", 
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

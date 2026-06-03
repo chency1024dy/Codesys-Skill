@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ErrorStop : BOOL\n", 
+  "guid": "2c8291dc-4f48-4f24-ac1d-7e41a1846376", 
+  "implementation": null, 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": false
+  }, 
+  "name": "ErrorStop", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorStop", 
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "", 
+  "guid": "ec6321d8-a99f-4daf-87ae-a28576a073c7", 
+  "implementation": "ACSActPos := fbGetActAcsPos.Position.v;", 
+  "kind": "textual_object", 
+  "markers": {
+    "has_textual_declaration": true, 
+    "has_textual_implementation": true
+  }, 
+  "name": "Get", 
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e/ACSActPos", 
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e/ACSActPos/Get", 
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}
