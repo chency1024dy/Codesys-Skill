@@ -22,6 +22,7 @@ Use this skill to inspect, review, edit, and validate CODESYS 3.5 or HCPWorks3 P
 ## Script Map
 
 - Detect installations with `scripts/host/find_codesys_install.py`.
+- Open projects interactively with `scripts/host/open_codesys_project.py`.
 - Launch ScriptEngine scripts with `scripts/host/run_codesys_script.py`.
 - Probe environment with `scripts/codesys/inspect_environment.py`.
 - Analyze project tree with `scripts/codesys/analyze_project_tree.py`.

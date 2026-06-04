@@ -24,9 +24,18 @@ Catalog supported official command-line options, usage templates, and execution 
 ### HCPWorks3
 ```powershell
 & "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" `
+  --profile="HCP Works3 V1.3.0" `
   --runscript="<script.py>" `
   --scriptargs:'<args>' `
   --noUI
+```
+
+### Interactive Project Open
+```powershell
+python scripts\host\open_codesys_project.py `
+  --exe "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe" `
+  --profile "HCP Works3 V1.3.0" `
+  --project "<path-to-project>\RobotTest.project"
 ```
 
 ## Option Catalog

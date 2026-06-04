@@ -57,6 +57,36 @@ class FindCodesysInstallTests(unittest.TestCase):
             installations,
         )
 
+    def test_iter_installations_discovers_non_default_hcpworks3_versions(self) -> None:
+        module = load_module("find_codesys_install", "scripts/host/find_codesys_install.py")
+
+        hcpworks3_root = Path(r"C:\Program Files\HCPWorks3_V1.4.0")
+        hcpworks3_exe = hcpworks3_root / "CODESYS" / "Common" / "HCPWorks3.exe"
+
+        def fake_exists(path: Path) -> bool:
+            return path in {
+                Path(r"C:\Program Files"),
+                hcpworks3_exe,
+            }
+
+        def fake_glob(path: Path, pattern: str):
+            if path == Path(r"C:\Program Files") and pattern == "HCPWorks3*":
+                return [hcpworks3_root]
+            return []
+
+        with mock.patch.object(module.Path, "exists", autospec=True, side_effect=fake_exists):
+            with mock.patch.object(module.Path, "glob", autospec=True, side_effect=fake_glob):
+                installations = module.iter_installations()
+
+        self.assertIn(
+            {
+                "kind": "hcpworks3",
+                "exe": str(hcpworks3_exe),
+                "exists": True,
+            },
+            installations,
+        )
+
 
 class RunCodesysScriptTests(unittest.TestCase):
     def test_build_command_quotes_profile_values_for_codesys_parser(self) -> None:
@@ -122,6 +152,70 @@ class RunCodesysScriptTests(unittest.TestCase):
         self.assertIn(f"--runscript={expected_target}", payload["command"])
         self.assertIn("--scriptargs:hello world", payload["command"])
         self.assertIn("--noUI", payload["command"])
+
+
+class OpenCodesysProjectTests(unittest.TestCase):
+    def test_build_command_opens_project_through_scriptengine(self) -> None:
+        module = load_module("open_codesys_project", "scripts/host/open_codesys_project.py")
+        args = module.build_parser().parse_args(
+            [
+                "--exe",
+                r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+                "--profile",
+                "HCP Works3 V1.3.0",
+                "--project",
+                r"C:\Users\CHENCHANGYI\Desktop\PLCPrgDemo\RobotTest.project",
+            ]
+        )
+
+        command = module.build_command(args)
+
+        self.assertIn('--profile="HCP Works3 V1.3.0"', command)
+        self.assertTrue(any(arg.startswith("--runscript=") for arg in command))
+        self.assertIn(
+            r"--scriptargs:C:\Users\CHENCHANGYI\Desktop\PLCPrgDemo\RobotTest.project",
+            command,
+        )
+        self.assertNotIn(
+            r"--project=C:\Users\CHENCHANGYI\Desktop\PLCPrgDemo\RobotTest.project",
+            command,
+        )
+
+    def test_build_windows_command_line_quotes_script_path_and_project_arg(self) -> None:
+        module = load_module("open_codesys_project", "scripts/host/open_codesys_project.py")
+        command = [
+            r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+            '--profile="HCP Works3 V1.3.0"',
+            r"--runscript=C:\Users\CHENCHANGYI\Documents\Codex\Codesys_CLI\scripts\codesys\open_project_in_ide.py",
+            r"--scriptargs:C:\Users\CHENCHANGYI\Desktop\PLCPrgDemo\RobotTest.project",
+        ]
+
+        command_line = module.build_windows_command_line(command)
+
+        self.assertIn('--profile="HCP Works3 V1.3.0"', command_line)
+        self.assertIn(
+            '--runscript="C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\scripts\\codesys\\open_project_in_ide.py"',
+            command_line,
+        )
+        self.assertIn(
+            '--scriptargs:"C:\\Users\\CHENCHANGYI\\Desktop\\PLCPrgDemo\\RobotTest.project"',
+            command_line,
+        )
+
+    def test_build_elevated_powershell_command_preserves_scriptengine_args(self) -> None:
+        module = load_module("open_codesys_project", "scripts/host/open_codesys_project.py")
+        command = [
+            r"C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe",
+            '--profile="HCP Works3 V1.3.0"',
+            r"--runscript=C:\Users\CHENCHANGYI\Documents\Codex\Codesys_CLI\scripts\codesys\open_project_in_ide.py",
+            r"--scriptargs:C:\Users\CHENCHANGYI\Desktop\PLCPrgDemo\RobotTest.project",
+        ]
+
+        powershell_command = module.build_elevated_powershell_command(command)
+
+        self.assertIn("-Verb RunAs", powershell_command)
+        self.assertIn("--runscript=C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\scripts\\codesys\\open_project_in_ide.py", powershell_command)
+        self.assertIn("--scriptargs:C:\\Users\\CHENCHANGYI\\Desktop\\PLCPrgDemo\\RobotTest.project", powershell_command)
 
 
 class AnalyzeProjectTreeTests(unittest.TestCase):
