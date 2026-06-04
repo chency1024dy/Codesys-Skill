@@ -249,7 +249,7 @@ When adding a new workflow, keep the skill aligned across:
 Run the current host-side test suite with:
 
 ```powershell
-python -m unittest tests.test_host_scripts
+python -m unittest tests.test_host_scripts tests.test_codesys_workflows
 ```
 
 ## Safety Notes and Limitations
@@ -277,6 +277,17 @@ Key packaged references include:
 - `references/version-compatibility.md`
 
 ## Status
+
+Current release label: `beta1.0`.
+
+`beta1.0` includes the expanded CODESYS automation workflows for online discovery, library and device inspection, project import/export, task and permission metadata, release artifact export, and copied-project IEC object generation.
+
+Validation status:
+
+- packaged skill validation reports `Skill is valid!`
+- regression suite passes with `tests.test_host_scripts` and `tests.test_codesys_workflows`
+- packaged scripts are synchronized with the top-level validated scripts
+- HCPWorks3 ScriptEngine validation artifacts are recorded in `knowledge-base/validation/plcprgdemo.md`
 
 This repository is an actively evolving skill workspace. The README describes the current checked-in behavior, but the safest source of truth for runtime guidance remains:
 

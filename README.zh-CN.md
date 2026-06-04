@@ -247,7 +247,7 @@ python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/cr
 当前主机侧测试可以通过下面的命令运行：
 
 ```powershell
-python -m unittest tests.test_host_scripts
+python -m unittest tests.test_host_scripts tests.test_codesys_workflows
 ```
 
 ## 安全说明与限制
@@ -275,6 +275,17 @@ python -m unittest tests.test_host_scripts
 - `references/version-compatibility.md`
 
 ## 状态说明
+
+当前版本标识：`beta1.0`。
+
+`beta1.0` 包含扩展后的 CODESYS 自动化工作流：在线发现、库与设备检查、项目导入/导出、任务与权限元数据、发布产物导出，以及基于项目副本的 IEC 对象生成。
+
+验证状态：
+
+- packaged skill 校验输出 `Skill is valid!`
+- 回归测试通过 `tests.test_host_scripts` 和 `tests.test_codesys_workflows`
+- packaged scripts 已与顶层验证过的脚本同步
+- HCPWorks3 ScriptEngine 验证产物已记录在 `knowledge-base/validation/plcprgdemo.md`
 
 这个仓库仍在持续演进中。README 描述的是当前仓库里已经提交的行为，但运行时最可靠的事实来源仍然是：
 
