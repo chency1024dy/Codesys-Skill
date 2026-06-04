@@ -1,0 +1,3 @@
+{"kind": "start", "left_project": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "right_project": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "compare_projects"}
+{"differences_detected": false, "kind": "project_compare_summary", "left_project": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "message": "same project path", "right_project": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "supported": true}
+{"kind": "end", "workflow": "compare_projects"}

@@ -222,5 +222,77 @@ class DeviceInspectionTests(unittest.TestCase):
         self.assertEqual(summary["mapping_count"], 0)
 
 
+class ProjectLifecycleTests(unittest.TestCase):
+    def test_compare_summary_distinguishes_unsupported_api(self) -> None:
+        module = load_module("compare_projects", "scripts/codesys/compare_projects.py")
+
+        summary = module.compare_summary(
+            "left.project",
+            "right.project",
+            supported=False,
+            differences_detected=None,
+            message="compare_to is unavailable",
+        )
+
+        self.assertEqual(summary["kind"], "project_compare_summary")
+        self.assertFalse(summary["supported"])
+        self.assertIsNone(summary["differences_detected"])
+        self.assertIn("unavailable", summary["message"])
+
+    def test_xml_export_summary_reports_output_path(self) -> None:
+        module = load_module("export_plcopenxml", "scripts/codesys/export_plcopenxml.py")
+
+        summary = module.export_summary(
+            "plcopenxml",
+            "Demo.project",
+            "artifacts/export.xml",
+            supported=True,
+            success=True,
+            message="exported",
+        )
+
+        self.assertEqual(summary["kind"], "project_export_summary")
+        self.assertEqual(summary["format"], "plcopenxml")
+        self.assertEqual(summary["output_path"], "artifacts/export.xml")
+        self.assertTrue(summary["success"])
+
+    def test_import_xml_requires_output_project_path(self) -> None:
+        module = load_module("import_plcopenxml", "scripts/codesys/import_plcopenxml.py")
+
+        with self.assertRaises(ValueError):
+            module.parse_script_args(["import_plcopenxml.py", "Demo.project", "export.xml"])
+
+    def test_runtime_summary_reports_artifact_count(self) -> None:
+        module = load_module("export_runtime_files", "scripts/codesys/export_runtime_files.py")
+
+        summary = module.runtime_summary(
+            "Demo.project",
+            "artifacts/runtime",
+            supported=True,
+            success=True,
+            artifacts=["Application.bootproject"],
+            message="generated",
+        )
+
+        self.assertEqual(summary["kind"], "runtime_export_summary")
+        self.assertTrue(summary["success"])
+        self.assertEqual(summary["artifact_count"], 1)
+
+    def test_open_archive_summary_reports_saved_copy(self) -> None:
+        module = load_module("open_project_archive", "scripts/codesys/open_project_archive.py")
+
+        summary = module.open_archive_summary(
+            "Demo.projectarchive",
+            "Demo_from_archive.project",
+            success=True,
+            message="opened",
+        )
+
+        self.assertEqual(summary["kind"], "project_archive_summary")
+        self.assertEqual(summary["archive_path"], "Demo.projectarchive")
+        self.assertEqual(summary["output_project_path"], "Demo_from_archive.project")
+        self.assertTrue(summary["success"])
+
+
 if __name__ == "__main__":
     unittest.main()

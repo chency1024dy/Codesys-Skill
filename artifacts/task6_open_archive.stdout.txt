@@ -1,0 +1,3 @@
+{"archive_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest_task6.projectarchive", "kind": "start", "output_project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest_from_archive.project", "workflow": "open_project_archive"}
+{"archive_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest_task6.projectarchive", "kind": "project_archive_summary", "message": "opened", "output_project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest_from_archive.project", "success": true}
+{"kind": "end", "success": true, "workflow": "open_project_archive"}

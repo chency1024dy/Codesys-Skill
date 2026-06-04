@@ -1,0 +1,3 @@
+{"kind": "start", "output_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest.xml", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "export_plcopenxml"}
+{"format": "plcopenxml", "kind": "project_export_summary", "message": "exported", "output_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task_phase1c\\RobotTest.xml", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "success": true, "supported": true}
+{"kind": "end", "success": true, "workflow": "export_plcopenxml"}

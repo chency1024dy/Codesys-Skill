@@ -1,0 +1,569 @@
+log4net:ERROR Failed to find configuration section 'log4net' in the application's .config file. Check your .config file for the <log4net> and <configSections> elements. The configuration section should look like: <section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler,log4net" />
+库管理器: Error: 不能打开库'#SM3_Robotics'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Robotics_Visu'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Transformation'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#Standard'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#BreakpointLogging'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#IODrvEtherCAT'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#IoStandard'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#3SLicense'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Basic'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_CNC'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#hcfaPlcLib'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#CAA Device Diagnosis'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#FMS'.(原因:未将对象引用设置到对象的实例。)
+Build: Text: C0: ------ 开始构建应用程序 Device.Application -------
+Build: Text: C0: 代码典型化...
+脚本消息: Error: 未将对象引用设置到对象的实例。
+Build: Text: C0: ------ 开始构建应用程序 Device.Application -------
+Build: Text: C0: 此应用程序是最新的
+Build: Error: C90: 对于基类 'AXIS_GROUP_REF_SM3'没有发现定义
+Build: Error: C77: 未知的类型: 'KinFMS.FMS_Polar_Z'
+Build: Error: C32: 不能将类型 '未知的类型: 'STRUCT(lrOffset := 102)'' 转换为类型'KinFMS.FMS_Polar_Z'
+Build: Error: C46: 没有定义标识符'lrOffset' 
+Build: Error: C18: 'lrOffset'是无效的赋值目标
+Build: Error: C77: 未知的类型: 'AXIS_GROUP_REF_SM3'
+Build: Error: C77: 未知的类型: 'MC_GroupReadStatus'
+Build: Error: C77: 未知的类型: 'MC_GroupReadError'
+Build: Error: C77: 未知的类型: 'MC_GroupEnable'
+Build: Error: C77: 未知的类型: 'MC_GroupDisable'
+Build: Error: C77: 未知的类型: 'MC_GroupReset'
+Build: Error: C77: 未知的类型: 'SMC_GroupPower'
+Build: Error: C77: 未知的类型: 'MC_GroupReadActualPosition'
+Build: Error: C77: 未知的类型: 'MC_GroupReadActualPosition'
+Build: Error: C77: 未知的类型: 'SMC_GroupSetTool'
+Build: Error: C77: 未知的类型: 'SMC_GroupJog2'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C77: 未知的类型: 'SMC_COORD_SYSTEM'
+Build: Error: C77: 未知的类型: 'MC_MoveDirectAbsolute'
+Build: Error: C77: 未知的类型: 'MC_MoveLinearAbsolute'
+Build: Error: C77: 未知的类型: 'MC_GroupInterrupt'
+Build: Error: C77: 未知的类型: 'MC_GroupContinue'
+Build: Error: C77: 未知的类型: 'MC_GroupStop'
+Build: Error: C77: 未知的类型: 'SMC_AXIS_GROUP_CONTINUE_DATA'
+Build: Error: C77: 未知的类型: 'SMC_POS_REF'
+Build: Error: C77: 未知的类型: 'SMC_COORD_SYSTEM'
+Build: Error: C77: 未知的类型: 'SMC_POS_REF'
+Build: Error: C77: 未知的类型: 'SMC_GroupSetAncillaryAxisLimits'
+Build: Error: C77: 未知的类型: 'SMC_GroupSetAncillaryPathLimits'
+Build: Error: C77: 未知的类型: 'MC_GroupSetOverride'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1000, dwValue := ADR(S8e14845cHPS_2.p0), wType := WORD#28, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S8e14845cHPS_2' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#2001, dwValue := ADR(S8e14845cHPS_2.p1), wType := WORD#28, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400000, dwValue := ADR(S8e14845cHPS_2.p2), wType := WORD#12, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400100, dwValue := ADR(S8e14845cHPS_2.p3), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400101, dwValue := ADR(S8e14845cHPS_2.p4), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400102, dwValue := ADR(S8e14845cHPS_2.p5), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400103, dwValue := ADR(S8e14845cHPS_2.p6), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400104, dwValue := ADR(S8e14845cHPS_2.p7), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400105, dwValue := ADR(S8e14845cHPS_2.p8), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400106, dwValue := ADR(S8e14845cHPS_2.p9), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400107, dwValue := ADR(S8e14845cHPS_2.pa), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400108, dwValue := ADR(S8e14845cHPS_2.pb), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400109, dwValue := ADR(S8e14845cHPS_2.pc), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400110, dwValue := ADR(S8e14845cHPS_2.pd), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400111, dwValue := ADR(S8e14845cHPS_2.pe), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400112, dwValue := ADR(S8e14845cHPS_2.pf), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400113, dwValue := ADR(S8e14845cHPS_2.p10), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400114, dwValue := ADR(S8e14845cHPS_2.p11), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400115, dwValue := ADR(S8e14845cHPS_2.p12), wType := WORD#28, wLen := WORD#544, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400200, dwValue := ADR(S8e14845cHPS_2.p13), wType := WORD#28, wLen := WORD#256, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400300, dwValue := ADR(S8e14845cHPS_2.p14), wType := WORD#28, wLen := WORD#128, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#400010, dwValue := ADR(Se391ffd4HPS_2.p0), wType := WORD#6, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'Se391ffd4HPS_2' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306368, dwValue := ADR(Se391ffd4HPS_2.p1), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805326848, dwValue := ADR(Se391ffd4HPS_2.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805371904, dwValue := ADR(Se391ffd4HPS_2.p3), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805392384, dwValue := ADR(Se391ffd4HPS_2.p4), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805392640, dwValue := ADR(Se391ffd4HPS_2.p5), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805392650, dwValue := ADR(Se391ffd4HPS_2.p6), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805437440, dwValue := ADR(Se391ffd4HPS_2.p7), wType := WORD#10, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805457920, dwValue := ADR(Se391ffd4HPS_2.p8), wType := WORD#16, wLen := WORD#808, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805457921, dwValue := ADR(Se391ffd4HPS_2.p9), wType := WORD#17, wLen := WORD#1616, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458176, dwValue := ADR(Se391ffd4HPS_2.pa), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458432, dwValue := ADR(Se391ffd4HPS_2.pb), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458688, dwValue := ADR(Se391ffd4HPS_2.pc), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458944, dwValue := ADR(Se391ffd4HPS_2.pd), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458960, dwValue := ADR(Se391ffd4HPS_2.pe), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805458968, dwValue := ADR(Se391ffd4HPS_2.pf), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805459200, dwValue := ADR(Se391ffd4HPS_2.p10), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805459280, dwValue := ADR(Se391ffd4HPS_2.p11), wType := WORD#3, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805459456, dwValue := ADR(Se391ffd4HPS_2.p12), wType := WORD#6, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805459712, dwValue := ADR(Se391ffd4HPS_2.p13), wType := WORD#12, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805459984, dwValue := ADR(Se391ffd4HPS_2.p14), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805502976, dwValue := ADR(Se391ffd4HPS_2.p15), wType := WORD#28, wLen := WORD#448, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805502977, dwValue := ADR(Se391ffd4HPS_2.p16), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741826, dwValue := ADR(Se391ffd4HPS_2.p17), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741827, dwValue := ADR(Se391ffd4HPS_2.p18), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741829, dwValue := ADR(Se391ffd4HPS_2.p19), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741830, dwValue := ADR(Se391ffd4HPS_2.p1a), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741831, dwValue := ADR(Se391ffd4HPS_2.p1b), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741832, dwValue := ADR(Se391ffd4HPS_2.p1c), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741833, dwValue := ADR(Se391ffd4HPS_2.p1d), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741834, dwValue := ADR(Se391ffd4HPS_2.p1e), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741835, dwValue := ADR(Se391ffd4HPS_2.p1f), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073741836, dwValue := ADR(Se391ffd4HPS_2.p20), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745920, dwValue := ADR(Se391ffd4HPS_2.p21), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745925, dwValue := ADR(Se391ffd4HPS_2.p22), wType := WORD#26, wLen := WORD#48, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745927, dwValue := ADR(Se391ffd4HPS_2.p23), wType := WORD#26, wLen := WORD#48, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745929, dwValue := ADR(Se391ffd4HPS_2.p24), wType := WORD#16, wLen := WORD#808, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745930, dwValue := ADR(Se391ffd4HPS_2.p25), wType := WORD#17, wLen := WORD#1616, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1073745931, dwValue := ADR(Se391ffd4HPS_2.p26), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306384, dwValue := ADR(S9be18982HPS_1.p0), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S9be18982HPS_1' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306400, dwValue := ADR(S9be18982HPS_1.p1), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306416, dwValue := ADR(S9be18982HPS_1.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306432, dwValue := ADR(S9be18982HPS_1.p3), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306448, dwValue := ADR(S9be18982HPS_1.p4), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306464, dwValue := ADR(S9be18982HPS_1.p5), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#805306480, dwValue := ADR(S9be18982HPS_1.p6), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074796544, dwValue := ADR(S9be18982HPS_1.p7), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074796545, dwValue := ADR(S9be18982HPS_1.p8), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074796546, dwValue := ADR(S9be18982HPS_1.p9), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074796547, dwValue := ADR(S9be18982HPS_1.pa), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074796548, dwValue := ADR(S9be18982HPS_1.pb), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074855936, dwValue := ADR(S9be18982HPS_1.pc), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074855937, dwValue := ADR(S9be18982HPS_1.pd), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074856000, dwValue := ADR(S9be18982HPS_1.pe), wType := WORD#11, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1074856001, dwValue := ADR(S9be18982HPS_1.pf), wType := WORD#11, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1342177280, dwValue := ADR(S9be18982HPS_1.p10), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1342177312, dwValue := ADR(S9be18982HPS_1.p11), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1342504960, dwValue := ADR(S9be18982HPS_1.p12), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1342636032, dwValue := ADR(S9be18982HPS_1.p13), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1610633216, dwValue := ADR(S9be18982HPS_1.p14), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1610678272, dwValue := ADR(S9be18982HPS_1.p15), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1610698752, dwValue := ADR(S9be18982HPS_1.p16), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1610764288, dwValue := ADR(S9be18982HPS_1.p17), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1610809344, dwValue := ADR(S9be18982HPS_1.p18), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#4711, dwValue := ADR(Sd914b947HPS_2.p0), wType := WORD#16, wLen := WORD#648, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'Sd914b947HPS_2' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41000, dwValue := ADR(Sd914b947HPS_2.p1), wType := WORD#2, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#4711, dwValue := ADR(Sfb87681bHPS_2.p0), wType := WORD#16, wLen := WORD#648, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'Sfb87681bHPS_2' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41000, dwValue := ADR(Sfb87681bHPS_2.p1), wType := WORD#2, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1021, dwValue := ADR(S2af03e49HPS_0.p0), wType := WORD#3, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S2af03e49HPS_0' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1040, dwValue := ADR(S2af03e49HPS_0.p1), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1051, dwValue := ADR(S2af03e49HPS_0.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1052, dwValue := ADR(S2af03e49HPS_0.p3), wType := WORD#8, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1060, dwValue := ADR(S2af03e49HPS_0.p4), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1061, dwValue := ADR(S2af03e49HPS_0.p5), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1062, dwValue := ADR(S2af03e49HPS_0.p6), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1113, dwValue := ADR(S2af03e49HPS_0.p7), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1123, dwValue := ADR(S2af03e49HPS_0.p8), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1133, dwValue := ADR(S2af03e49HPS_0.p9), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1143, dwValue := ADR(S2af03e49HPS_0.pa), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1144, dwValue := ADR(S2af03e49HPS_0.pb), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1200, dwValue := ADR(S2af03e49HPS_0.pc), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1201, dwValue := ADR(S2af03e49HPS_0.pd), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1203, dwValue := ADR(S2af03e49HPS_0.pe), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1205, dwValue := ADR(S2af03e49HPS_0.pf), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1250, dwValue := ADR(S2af03e49HPS_0.p10), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1021, dwValue := ADR(Sb710ef36HPS_0.p0), wType := WORD#3, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'Sb710ef36HPS_0' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1040, dwValue := ADR(Sb710ef36HPS_0.p1), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1051, dwValue := ADR(Sb710ef36HPS_0.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1052, dwValue := ADR(Sb710ef36HPS_0.p3), wType := WORD#8, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1060, dwValue := ADR(Sb710ef36HPS_0.p4), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1061, dwValue := ADR(Sb710ef36HPS_0.p5), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1062, dwValue := ADR(Sb710ef36HPS_0.p6), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1113, dwValue := ADR(Sb710ef36HPS_0.p7), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1123, dwValue := ADR(Sb710ef36HPS_0.p8), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1133, dwValue := ADR(Sb710ef36HPS_0.p9), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1143, dwValue := ADR(Sb710ef36HPS_0.pa), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1144, dwValue := ADR(Sb710ef36HPS_0.pb), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1200, dwValue := ADR(Sb710ef36HPS_0.pc), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1201, dwValue := ADR(Sb710ef36HPS_0.pd), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1203, dwValue := ADR(Sb710ef36HPS_0.pe), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1205, dwValue := ADR(Sb710ef36HPS_0.pf), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1250, dwValue := ADR(Sb710ef36HPS_0.p10), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1021, dwValue := ADR(S45fb42d9HPS_0.p0), wType := WORD#3, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S45fb42d9HPS_0' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1040, dwValue := ADR(S45fb42d9HPS_0.p1), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1051, dwValue := ADR(S45fb42d9HPS_0.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1052, dwValue := ADR(S45fb42d9HPS_0.p3), wType := WORD#8, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1060, dwValue := ADR(S45fb42d9HPS_0.p4), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1061, dwValue := ADR(S45fb42d9HPS_0.p5), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1062, dwValue := ADR(S45fb42d9HPS_0.p6), wType := WORD#7, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1113, dwValue := ADR(S45fb42d9HPS_0.p7), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1123, dwValue := ADR(S45fb42d9HPS_0.p8), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1133, dwValue := ADR(S45fb42d9HPS_0.p9), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1143, dwValue := ADR(S45fb42d9HPS_0.pa), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1144, dwValue := ADR(S45fb42d9HPS_0.pb), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1200, dwValue := ADR(S45fb42d9HPS_0.pc), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1201, dwValue := ADR(S45fb42d9HPS_0.pd), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1203, dwValue := ADR(S45fb42d9HPS_0.pe), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1205, dwValue := ADR(S45fb42d9HPS_0.pf), wType := WORD#0, wLen := WORD#8, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#1250, dwValue := ADR(S45fb42d9HPS_0.p10), wType := WORD#15, wLen := WORD#64, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'm_id' 
+Build: Error: C18: 'm_id'是无效的赋值目标
+Build: Error: C0: 无法找到运动学模型功能块 'KinFMS.FMS_Polar_Z'
+Build: Error: C77: 未知的类型: 'DED.CAADiagDeviceDefault'
+Build: Error: C77: 未知的类型: 'DED.CAADiagDeviceDefault'
+Build: Error: C77: 未知的类型: 'DED.CAADiagDeviceDefault'
+Build: Error: C77: 未知的类型: 'DED.CAADiagDeviceDefault'
+Build: Error: C77: 未知的类型: 'DED.INode'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C77: 未知的类型: 'IoDrvEthercatLib.IODrvEtherCAT_Diag'
+Build: Error: C77: 未知的类型: 'IoDrvEthercatLib.ETCSlave_Diag'
+Build: Error: C77: 未知的类型: 'IoConfigTaskMap'
+Build: Error: C32: 不能将类型 '未知的类型: 'ADR(DED.g_itfRootINodeInst)'' 转换为类型'POINTER TO BYTE'
+Build: Error: C77: 未知的类型: 'DED.g_itfRootINodeInst'
+Build: Error: C63: 'CAA DEVICE DIAGNOSIS, 3.5.14.0 (CAA TECHNICAL WORKGROUP)' 不包含'g_itfRootINodeInst'的定义
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41001, dwValue := ADR(S8dcd54c5HPS_4.p0), wType := WORD#11, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S8dcd54c5HPS_4' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41002, dwValue := ADR(S8dcd54c5HPS_4.p1), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41003, dwValue := ADR(S8dcd54c5HPS_4.p2), wType := WORD#4, wLen := WORD#32, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41004, dwValue := ADR(S8dcd54c5HPS_4.p3), wType := WORD#11, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41005, dwValue := ADR(S8dcd54c5HPS_4.p4), wType := WORD#11, wLen := WORD#16, dwFlags := DWORD#50)'
+Build: Error: C77: 未知的类型: 'IoConfigParameter'
+Build: Error: C229: 需要常数值替代'STRUCT(dwParameterId := DWORD#41000, dwValue := ADR(S8dcd54c5HPS_5.p0), wType := WORD#16, wLen := WORD#648, dwFlags := DWORD#50)'
+Build: Error: C46: 没有定义标识符'dwParameterId' 
+Build: Error: C18: 'dwParameterId'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwValue' 
+Build: Error: C18: 'dwValue'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'S8dcd54c5HPS_5' 
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'wLen' 
+Build: Error: C18: 'wLen'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C77: 未知的类型: 'IoConfigConnector'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#4102, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := 0)'
+Build: Error: C46: 没有定义标识符'wType' 
+Build: Error: C18: 'wType'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwFlags' 
+Build: Error: C18: 'dwFlags'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'dwNumOfParameters' 
+Build: Error: C18: 'dwNumOfParameters'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'pParameterList' 
+Build: Error: C18: 'pParameterList'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'pFather' 
+Build: Error: C18: 'pFather'是无效的赋值目标
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#32900, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[0]))'
+Build: Error: C46: 没有定义标识符'moduleList' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1279, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[0]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1024, dwFlags := DWORD#1, dwNumOfParameters := DWORD#17, pParameterList := ADR(GVL_Io_2af03e49_cb69_4b55_a4c6_1fd281cad28a_HPS_0.Io_2af03e49_cb69_4b55_a4c6_1fd281cad28a_HPS_0), pFather := ADR(moduleList[2]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_2af03e49_cb69_4b55_a4c6_1fd281cad28a_HPS_0' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1248, dwFlags := DWORD#241, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[3]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1024, dwFlags := DWORD#1, dwNumOfParameters := DWORD#17, pParameterList := ADR(GVL_Io_b710ef36_e050_4aec_b067_bc17c57c472a_HPS_0.Io_b710ef36_e050_4aec_b067_bc17c57c472a_HPS_0), pFather := ADR(moduleList[2]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_b710ef36_e050_4aec_b067_bc17c57c472a_HPS_0' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1248, dwFlags := DWORD#241, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[5]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1024, dwFlags := DWORD#1, dwNumOfParameters := DWORD#17, pParameterList := ADR(GVL_Io_45fb42d9_3437_4112_b08d_c50e55d561da_HPS_0.Io_45fb42d9_3437_4112_b08d_c50e55d561da_HPS_0), pFather := ADR(moduleList[2]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_45fb42d9_3437_4112_b08d_c50e55d561da_HPS_0' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#1248, dwFlags := DWORD#241, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[7]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#256, dwFlags := DWORD#1, dwNumOfParameters := DWORD#5, pParameterList := ADR(GVL_Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_4.Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_4), pFather := ADR(moduleList[0]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_4' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#257, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[9]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#32850, dwFlags := DWORD#1, dwNumOfParameters := DWORD#21, pParameterList := ADR(GVL_Io_8e14845c_25db_4a62_8da2_3ad1d63bc36d_HPS_2.Io_8e14845c_25db_4a62_8da2_3ad1d63bc36d_HPS_2), pFather := ADR(moduleList[10]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_8e14845c_25db_4a62_8da2_3ad1d63bc36d_HPS_2' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#256, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[9]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#32870, dwFlags := DWORD#1, dwNumOfParameters := DWORD#2, pParameterList := ADR(GVL_Io_d914b947_e9d3_4ae3_be0d_6424123cbaed_HPS_2.Io_d914b947_e9d3_4ae3_be0d_6424123cbaed_HPS_2), pFather := ADR(moduleList[12]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_d914b947_e9d3_4ae3_be0d_6424123cbaed_HPS_2' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#32871, dwFlags := DWORD#1, dwNumOfParameters := DWORD#2, pParameterList := ADR(GVL_Io_fb87681b_3914_4d56_b775_32eb8ca45137_HPS_2.Io_fb87681b_3914_4d56_b775_32eb8ca45137_HPS_2), pFather := ADR(moduleList[14]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_fb87681b_3914_4d56_b775_32eb8ca45137_HPS_2' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#64, dwFlags := DWORD#1, dwNumOfParameters := DWORD#39, pParameterList := ADR(GVL_Io_e391ffd4_512d_4af9_85f0_2f9ada4a112d_HPS_2.Io_e391ffd4_512d_4af9_85f0_2f9ada4a112d_HPS_2), pFather := ADR(moduleList[16]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_e391ffd4_512d_4af9_85f0_2f9ada4a112d_HPS_2' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#65, dwFlags := DWORD#1, dwNumOfParameters := DWORD#25, pParameterList := ADR(GVL_Io_9be18982_3044_44f3_a5b2_4bc9b01aa598_HPS_1.Io_9be18982_3044_44f3_a5b2_4bc9b01aa598_HPS_1), pFather := ADR(moduleList[17]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_9be18982_3044_44f3_a5b2_4bc9b01aa598_HPS_1' 
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#65, dwFlags := DWORD#1, dwNumOfParameters := DWORD#0, pParameterList := 0, pFather := ADR(moduleList[18]))'
+Build: Error: C229: 需要常数值替代'STRUCT(wType := WORD#32841, dwFlags := DWORD#1, dwNumOfParameters := DWORD#1, pParameterList := ADR(GVL_Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_5.Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_5), pFather := ADR(moduleList[0]))'
+Build: Error: C46: 没有定义标识符'GVL_Io_8dcd54c5_571a_452d_bce3_e5952f2cf549_HPS_5' 
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual.BeforeReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_1.BeforeReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_2.BeforeReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual.AfterReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'AfterReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_1.AfterReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'AfterReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_2.AfterReadInputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'AfterReadInputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual.BeforeWriteOutputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeWriteOutputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_1.BeforeWriteOutputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeWriteOutputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SM_Drive_Virtual_2.BeforeWriteOutputs'
+Build: Error: C77: 未知的类型: 'SM3_Basic.AXIS_REF_VIRTUAL_SM3'
+Build: Error: C63: '' 不包含'BeforeWriteOutputs'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'EtherCAT_Port3.TransmitTaskFrames'
+Build: Error: C77: 未知的类型: 'IoDrvEthercatLib.IODrvEtherCAT_Diag'
+Build: Error: C63: '' 不包含'TransmitTaskFrames'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'EtherCAT_Port3.TransmitTaskFrames'
+Build: Error: C77: 未知的类型: 'IoDrvEthercatLib.IODrvEtherCAT_Diag'
+Build: Error: C63: '' 不包含'TransmitTaskFrames'的定义
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'AxisGroup.AfterReadInputs'
+Build: Error: C4: 'AfterReadInputs' 不是'_AxisGroupFB_agAxisGroup'的组件
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'AxisGroup.BeforeWriteOutputs'
+Build: Error: C4: 'BeforeWriteOutputs' 不是'_AxisGroupFB_agAxisGroup'的组件
+Build: Information: C181: 相关位置
+Build: Error: C77: 未知的类型: 'SMC_Schedule_Planning'
+Build: Error: C77: 未知的类型: 'AXIS_GROUP_REF_SM3'
+Build: Error: C32: 不能将类型 '未知的类型: 'STRUCT(taskModel := STRUCT(l := 2, T_min := 0.001, T_off := 0.002))'' 转换为类型'SMC_Schedule_Planning'
+Build: Error: C46: 没有定义标识符'taskModel' 
+Build: Error: C18: 'taskModel'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'l' 
+Build: Error: C18: 'l'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'T_min' 
+Build: Error: C18: 'T_min'是无效的赋值目标
+Build: Error: C46: 没有定义标识符'T_off' 
+Build: Error: C18: 'T_off'是无效的赋值目标
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'scheduler'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SUPER^.InitializeVariables'
+Build: Error: C62: 'SUPER^' 不是结构化变量
+Build: Error: C122: 在此处上下文中，不允许表达式SUPER
+Build: Error: C46: 没有定义标识符'AddAxis' 
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'AddAxis'
+Build: Error: C46: 没有定义标识符'AddAxis' 
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'AddAxis'
+Build: Error: C46: 没有定义标识符'AddAxis' 
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'AddAxis'
+Build: Error: C46: 没有定义标识符'SetKinTransform' 
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'SetKinTransform'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C161: 数组边界 '(SMC_RCNST.MAX_AXES - 1)' 不是常量数值
+Build: Error: C77: 未知的类型: 'SMC_RCNST.MAX_AXES'
+Build: Error: C77: 未知的类型: 'SMC_POS_REF'
+Build: Error: C77: 未知的类型: 'SMC_POS_REF'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtPowerOn'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtPowerOff'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtResetError'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtSetManual'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtSetAuto'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtMovePtp'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtMoveLinear'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtLoadGCode'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtRunProgram'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtPause'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtResume'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtStop'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtEmergencyStop'
+Build: Information: C181: 相关位置
+Build: Error: C35: 需要程序名、函数或功能块实例替代 'rtClearEmergencyStop'
+Build: Information: C181: 相关位置
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'rtResetError.Q'
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C231: 此处需要有类型 'BOOL'的表达式
+Build: Error: C77: 未知的类型: 'R_TRIG'
+Build: Error: C63: '' 不包含'Q'的定义
+Build: Error: C18: 'stAxisLimit.fVelMax'是无效的赋值目标
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C63: '' 不包含'fVelMax'的定义
+Build: Error: C18: 'stAxisLimit.fAccMax'是无效的赋值目标
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C63: '' 不包含'fAccMax'的定义
+Build: Error: C18: 'stAxisLimit.fDecMax'是无效的赋值目标
+Build: Error: C77: 未知的类型: 'SMC_DYN_LIMITS'
+Build: Error: C63: '' 不包含'fDecMax'的定义
+Build: Error: C0: 多于500个错误：跳过所有进一步的错误信息
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+Build: Information: C181: 相关位置
+附加代码检查: Text: SA0: 其他代码检查...
+附加代码检查: Text: SA0: 其他代码检查完成-0 个错误
+Build: Error: C0: Internal error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 HCFA.HCPWorks3.NetWorkConfiguration.CommonClass.GetNavigatorControl()
+   在 HCFA.HCPWorks3.NetWorkConfiguration.CommonClass.GetDeviceSvNode(DeviceObjectTypes type, String name, String id)
+   在 HCFA.HCPWorks3.NetWorkConfiguration.Compile.CompileFactory.GetMiddleEmptySlot(List`1 indexs)
+   在 HCFA.HCPWorks3.NetWorkConfiguration.Compile.CompileFactory.OnAfterCompile(Object sender, CompileEventArgs e)
+   在 _3S.CoDeSys.Core.LanguageModel.CompileEventHandler.Invoke(Object sender, CompileEventArgs e)
+   在 _3S.CoDeSys.LanguageModelManager.LanguageModelManagerConsolidated.OnAfterCompile(AfterCompileEventArgs e)
+   在 ..()
+   在 ..(Boolean , Boolean , Boolean )
+   在 ..(Boolean )
+   在 ..()
+Build: Text: C0: 构建完整--502错误,0警告：不能下载
