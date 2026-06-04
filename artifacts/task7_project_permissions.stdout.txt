@@ -1,0 +1,7 @@
+{"kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "export_project_permissions"}
+{"available": true, "index": 0, "kind": "permission", "name": "get_user_management_permission", "raw": "<_3S.CoDeSys.ScriptDriverProjects.ScriptUserMgrPermission object at 0x000000000000006D [_3S.CoDeSys.ScriptDriverProjects.ScriptUserMgrPermission]>", "state": null}
+{"available": false, "index": 1, "kind": "permission", "name": "get_object_permission", "raw": null, "state": null}
+{"available": false, "index": 2, "kind": "permission", "name": "get_command_permission", "raw": null, "state": null}
+{"available": false, "index": 3, "kind": "permission", "name": "get_factory_permission", "raw": null, "state": null}
+{"kind": "project_permission_summary", "permission_count": 4, "supported": true}
+{"kind": "end", "supported": true, "workflow": "export_project_permissions"}

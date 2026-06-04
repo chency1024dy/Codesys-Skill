@@ -17,11 +17,19 @@ Core families:
 - `ScriptUserManagement` and `ScriptDeviceUserManagement`: inspect permissions, project users, device users, and security-related capability flags.
 - `device_repository`: inspect repository sources and device-description compatibility.
 
+Task and security workflow scripts:
+
+- `export_task_configuration.py`: read task configuration, task metadata, and watchdog fields when exposed by the profile.
+- `export_project_permissions.py`: read project permission handles and availability without mutating the project.
+- `export_project_users.py`: list project users and groups when user-management APIs are available.
+- `manage_device_users.py`: list device users by default; require explicit `--action ... --confirm` for mutating device-user operations.
+
 Workflow guidance:
 
 - Prefer `projects` and read-only tree traversal first.
 - Add `online` workflows only behind explicit action arguments for login, start, stop, write, or force operations.
 - Treat device parameters, user management, and repository mutation as opt-in workflows with capability probing before use.
+- Keep task, permission, and user exports read-only unless a user explicitly asks for a mutation workflow.
 - Treat compare, export, and documentation APIs as safer early additions than import or online mutation.
 
 Safety rules:

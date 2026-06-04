@@ -1,0 +1,6 @@
+{"kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "export_project_users"}
+{"enabled": null, "groups": ["ScriptGroup(Everyone, project=0)", "ScriptGroup(Owner, project=0)"], "index": 0, "kind": "project_user", "name": "Owner", "raw": "ScriptUser(Owner, project=0)"}
+{"index": 0, "kind": "project_group", "name": "Everyone", "raw": "ScriptGroup(Everyone, project=0)"}
+{"index": 1, "kind": "project_group", "name": "Owner", "raw": "ScriptGroup(Owner, project=0)"}
+{"group_count": 2, "kind": "project_user_summary", "supported": true, "user_count": 1}
+{"kind": "end", "supported": true, "workflow": "export_project_users"}

@@ -294,5 +294,72 @@ class ProjectLifecycleTests(unittest.TestCase):
         self.assertTrue(summary["success"])
 
 
+class TaskAndSecurityWorkflowTests(unittest.TestCase):
+    def test_task_configuration_summary_counts_tasks(self) -> None:
+        module = load_module("export_task_configuration", "scripts/codesys/export_task_configuration.py")
+
+        summary = module.task_configuration_summary([{"kind": "task"}])
+
+        self.assertEqual(summary["kind"], "task_configuration_summary")
+        self.assertEqual(summary["task_count"], 1)
+
+    def test_task_record_reads_priority_interval_and_watchdog(self) -> None:
+        module = load_module("export_task_configuration", "scripts/codesys/export_task_configuration.py")
+
+        class Watchdog:
+            enabled = True
+            time = 10
+            time_unit = "ms"
+
+        class FakeTask:
+            name = "MainTask"
+            priority = 1
+            interval = "T#10ms"
+            watchdog = Watchdog()
+
+        record = module.task_record(FakeTask(), "Device/Task Configuration", 0)
+
+        self.assertEqual(record["kind"], "task")
+        self.assertEqual(record["name"], "MainTask")
+        self.assertEqual(record["priority"], 1)
+        self.assertEqual(record["watchdog"]["enabled"], True)
+
+    def test_permission_summary_reports_supported_state(self) -> None:
+        module = load_module("export_project_permissions", "scripts/codesys/export_project_permissions.py")
+
+        summary = module.permission_summary(supported=True, records=[{"kind": "permission"}])
+
+        self.assertEqual(summary["kind"], "project_permission_summary")
+        self.assertTrue(summary["supported"])
+        self.assertEqual(summary["permission_count"], 1)
+
+    def test_project_user_record_reads_name_and_groups(self) -> None:
+        module = load_module("export_project_users", "scripts/codesys/export_project_users.py")
+
+        class FakeUser:
+            name = "Engineer"
+            groups = ["Developers"]
+
+        record = module.user_record(FakeUser(), 0)
+
+        self.assertEqual(record["kind"], "project_user")
+        self.assertEqual(record["name"], "Engineer")
+        self.assertEqual(record["groups"], ["Developers"])
+
+    def test_manage_device_users_requires_explicit_action_for_mutation(self) -> None:
+        module = load_module("manage_device_users", "scripts/codesys/manage_device_users.py")
+
+        with self.assertRaises(ValueError):
+            module.parse_script_args(["manage_device_users.py", "download"])
+
+    def test_manage_device_users_allows_read_only_list_by_default(self) -> None:
+        module = load_module("manage_device_users", "scripts/codesys/manage_device_users.py")
+
+        action, confirmed = module.parse_script_args(["manage_device_users.py"])
+
+        self.assertEqual(action, "list")
+        self.assertFalse(confirmed)
+
+
 if __name__ == "__main__":
     unittest.main()
