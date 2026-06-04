@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD AddGCodeLine : BOOL\nVAR_INPUT\n\tsLine: STRING(255);\nEND_VAR\nVAR\n\tiBlock: INT;\n\tiCmd: INT;\nEND_VAR\n",
+  "guid": "7ee0040a-707b-4f42-aeb2-13532a9acef3",
+  "implementation": "AddGCodeLine := FALSE;\n_xProgramDone := FALSE;\n_xProgramError := FALSE;\n_udiProgramErrorID := UDINT#0;\n\nIF _xProgramActive OR _xProgramRun THEN\n\t_xProgramError := TRUE;\n\t_udiProgramErrorID := UDINT#2001;\n\tRETURN;\nEND_IF;\n\nIF _iProgramCount > INT#99 THEN\n\t_xProgramError := TRUE;\n\t_udiProgramErrorID := UDINT#2002;\n\tRETURN;\nEND_IF;\n\nIF HasWord(sLine := sLine, sWord := 'G01') OR HasWord(sLine := sLine, sWord := 'G1') THEN\n\tiCmd := INT#1;\nELSIF HasWord(sLine := sLine, sWord := 'G02') OR HasWord(sLine := sLine, sWord := 'G2') THEN\n\tiCmd := INT#2;\nELSIF HasWord(sLine := sLine, sWord := 'G03') OR HasWord(sLine := sLine, sWord := 'G3') THEN\n\tiCmd := INT#3;\nELSIF HasWord(sLine := sLine, sWord := 'G00') OR HasWord(sLine := sLine, sWord := 'G0') THEN\n\tiCmd := INT#0;\nELSE\n\t_xProgramError := TRUE;\n\t_udiProgramErrorID := UDINT#2000;\n\tRETURN;\nEND_IF;\n\niBlock := _iProgramCount;\n_aProgCmd[iBlock] := iCmd;\n\nIF iBlock = INT#0 THEN\n\t_aProgX[iBlock] := fbGetActWCSPos.Position.v[0];\n\t_aProgY[iBlock] := fbGetActWCSPos.Position.v[1];\n\t_aProgZ[iBlock] := fbGetActWCSPos.Position.v[2];\n\t_aProgF[iBlock] := LREAL#100.0;\nELSE\n\t_aProgX[iBlock] := _aProgX[iBlock - INT#1];\n\t_aProgY[iBlock] := _aProgY[iBlock - INT#1];\n\t_aProgZ[iBlock] := _aProgZ[iBlock - INT#1];\n\t_aProgF[iBlock] := _aProgF[iBlock - INT#1];\nEND_IF;\n\nIF HasWord(sLine := sLine, sWord := 'X') THEN\n\t_aProgX[iBlock] := ParseWord(sLine := sLine, sWord := 'X');\nEND_IF;\n\nIF HasWord(sLine := sLine, sWord := 'Y') THEN\n\t_aProgY[iBlock] := ParseWord(sLine := sLine, sWord := 'Y');\nEND_IF;\n\nIF HasWord(sLine := sLine, sWord := 'Z') THEN\n\t_aProgZ[iBlock] := ParseWord(sLine := sLine, sWord := 'Z');\nEND_IF;\n\nIF HasWord(sLine := sLine, sWord := 'F') THEN\n\t_aProgF[iBlock] := ParseWord(sLine := sLine, sWord := 'F');\nEND_IF;\n\nIF (_aProgF[iBlock] <= LREAL#0.0) OR (_aProgF[iBlock] > _stAutoPathLimit.fVelMax) THEN\n\t_xProgramError := TRUE;\n\t_udiProgramErrorID := UDINT#2010;\n\tRETURN;\nEND_IF;\n\n_iProgramCount := _iProgramCount + INT#1;\nAddGCodeLine := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "AddGCodeLine",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f/AddGCodeLine",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

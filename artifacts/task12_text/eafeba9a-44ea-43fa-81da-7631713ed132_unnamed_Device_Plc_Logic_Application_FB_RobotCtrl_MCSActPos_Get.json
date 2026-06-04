@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "eafeba9a-44ea-43fa-81da-7631713ed132",
+  "implementation": "MCSActPos := fbGetActWCSPos.Position.v;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e/MCSActPos",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u4f4d\u7f6e/MCSActPos/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

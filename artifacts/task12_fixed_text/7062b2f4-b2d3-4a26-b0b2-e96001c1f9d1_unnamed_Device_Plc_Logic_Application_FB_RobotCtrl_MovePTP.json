@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD MovePTP : BOOL\nVAR_INPUT\n\tstPosition: SMC_POS_REF;\n\tcoord: SMC_COORD_SYSTEM;\n\tlrVelFactor: LREAL;\n\tlrAccFactor: LREAL;\n\tlrJerkFactor: LREAL;\nEND_VAR\n",
+  "guid": "7062b2f4-b2d3-4a26-b0b2-e96001c1f9d1",
+  "implementation": "_xJogRequest := FALSE;\n_xLinearRequest := FALSE;\n_xResumeRequest := FALSE;\n\n_stMovePosition := stPosition;\n_eMoveCoordSystem := coord;\n_lrMoveVelFactor := lrVelFactor;\n_lrMoveAccFactor := lrAccFactor;\n_lrMoveJerkFactor := lrJerkFactor;\n\nIF (lrVelFactor <= LREAL#0.0) OR (lrVelFactor > LREAL#1.0) OR (lrAccFactor <= LREAL#0.0) OR (lrAccFactor > LREAL#1.0) OR (lrJerkFactor <= LREAL#0.0) OR (lrJerkFactor > LREAL#1.0) THEN\n\t_udiDynLimitErrorID := UDINT#3103;\n\tRETURN;\nEND_IF;\n\nIF _xManualAllowed AND NOT _xMotionCommandActive THEN\n\t_xPTPRequest := TRUE;\nELSE\n\t_xPTPRequest := FALSE;\nEND_IF;\n\nMovePTP := _xPTPRequest OR fbMovePTP.Active OR fbMovePTP.Busy;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "MovePTP",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/MovePTP",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

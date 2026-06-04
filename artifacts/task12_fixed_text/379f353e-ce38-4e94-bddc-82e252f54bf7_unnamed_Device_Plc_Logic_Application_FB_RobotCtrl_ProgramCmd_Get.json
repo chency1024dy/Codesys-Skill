@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "379f353e-ce38-4e94-bddc-82e252f54bf7",
+  "implementation": "IF (_iProgramIndex >= INT#0) AND (_iProgramIndex < _iProgramCount) THEN\n\tProgramCmd := _aProgCmd[_iProgramIndex];\nELSE\n\tProgramCmd := INT#-1;\nEND_IF;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5/ProgramCmd",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5/ProgramCmd/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

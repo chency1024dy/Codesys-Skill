@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "b85728b9-0cd2-443a-bdd2-fb311e179a17",
+  "implementation": "DynLimitDone := _xApplyDynLimitsDone;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/DynLimitDone",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/DynLimitDone/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

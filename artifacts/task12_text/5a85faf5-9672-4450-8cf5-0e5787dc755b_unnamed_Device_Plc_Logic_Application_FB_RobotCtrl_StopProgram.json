@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD StopProgram : BOOL\n",
+  "guid": "5a85faf5-9672-4450-8cf5-0e5787dc755b",
+  "implementation": "_xProgramRun := FALSE;\n_xProgramActive := FALSE;\n_xProgramSegmentBusy := FALSE;\n\nStopProgram := StopMotion();",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "StopProgram",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f/StopProgram",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

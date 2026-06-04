@@ -832,7 +832,7 @@ Expected: commit succeeds.
 - Modify: `skill-workspace/codesys-skill/references/*.md`
 - Modify: `skill-workspace/codesys-skill/scripts/**/*.py`
 
-- [ ] **Step 1: Validate read-only project analysis**
+- [x] **Step 1: Validate read-only project analysis**
 
 Run the skill scripts against:
 
@@ -848,7 +848,7 @@ textual code extraction exists
 analysis report identifies applications, POUs, and textual objects
 ```
 
-- [ ] **Step 2: Validate code review**
+- [x] **Step 2: Validate code review**
 
 Run the review workflow.
 
@@ -860,7 +860,7 @@ findings are tied to object names or exact extracted code locations when availab
 no project modifications occur
 ```
 
-- [ ] **Step 3: Validate build**
+- [x] **Step 3: Validate build**
 
 Run the build workflow.
 
@@ -871,7 +871,7 @@ compiler messages are captured
 success/failure is explicitly detected
 ```
 
-- [ ] **Step 4: Validate safe patch**
+- [x] **Step 4: Validate safe patch**
 
 Run a comment-only or no-op textual patch on a project copy.
 
@@ -884,7 +884,7 @@ original unchanged
 build result captured
 ```
 
-- [ ] **Step 5: Validate compile error repair**
+- [x] **Step 5: Validate compile error repair**
 
 Create a controlled broken copy, build it, repair it, and rebuild.
 
@@ -896,7 +896,7 @@ repair changes only the intended textual object
 rebuild verifies the repair
 ```
 
-- [ ] **Step 6: Run final git status**
+- [x] **Step 6: Run final git status**
 
 Run:
 
@@ -906,7 +906,7 @@ git status --short --branch
 
 Expected: only intentional files are changed or the working tree is clean after final commit.
 
-- [ ] **Step 7: Commit validation updates**
+- [x] **Step 7: Commit validation updates**
 
 Run:
 

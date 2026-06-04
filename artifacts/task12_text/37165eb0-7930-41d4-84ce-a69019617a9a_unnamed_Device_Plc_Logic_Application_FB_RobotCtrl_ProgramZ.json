@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramZ : LREAL\n",
+  "guid": "37165eb0-7930-41d4-84ce-a69019617a9a",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "ProgramZ",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u5f53\u524d\u6bb5/ProgramZ",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

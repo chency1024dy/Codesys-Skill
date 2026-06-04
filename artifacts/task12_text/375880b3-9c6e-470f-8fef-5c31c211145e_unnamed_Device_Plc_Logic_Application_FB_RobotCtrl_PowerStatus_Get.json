@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "375880b3-9c6e-470f-8fef-5c31c211145e",
+  "implementation": "PowerStatus := fbGroupEnable.Done AND fbPowerOn.Status;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/PowerStatus",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/PowerStatus/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

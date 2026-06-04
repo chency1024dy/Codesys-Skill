@@ -1,0 +1,4 @@
+{"action": "build", "kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12\\RobotTest_task12_broken.project"}
+{"kind": "build_message", "line": null, "message": "\u672a\u5c06\u5bf9\u8c61\u5f15\u7528\u8bbe\u7f6e\u5230\u5bf9\u8c61\u7684\u5b9e\u4f8b\u3002", "object": null, "raw": "\u672a\u5c06\u5bf9\u8c61\u5f15\u7528\u8bbe\u7f6e\u5230\u5bf9\u8c61\u7684\u5b9e\u4f8b\u3002", "severity": "Error"}
+{"action": "build", "application": "Application", "has_errors": true, "kind": "build_summary", "message_count": 1}
+{"has_errors": true, "kind": "end", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12\\RobotTest_task12_broken.project"}

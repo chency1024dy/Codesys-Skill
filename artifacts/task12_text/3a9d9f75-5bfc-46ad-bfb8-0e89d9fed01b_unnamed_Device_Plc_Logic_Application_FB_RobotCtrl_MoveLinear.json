@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD MoveLinear : BOOL\nVAR_INPUT\n\tstPosition: SMC_POS_REF;\n\tlrVelocity: LREAL;\n\tlrAcceleration: LREAL;\n\tlrDeceleration: LREAL;\n\tlrJerk: LREAL;\n\tcoord: SMC_COORD_SYSTEM;\n\tlrVelFactor: LREAL;\n\tlrAccFactor: LREAL;\n\tlrJerkFactor: LREAL;\nEND_VAR\n",
+  "guid": "3a9d9f75-5bfc-46ad-bfb8-0e89d9fed01b",
+  "implementation": "_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xResumeRequest := FALSE;\n\n_stMovePosition := stPosition;\n_lrMoveVelocity := lrVelocity;\n_lrMoveAcc := lrAcceleration;\n_lrMoveDec := lrDeceleration;\n_lrMoveJerk := lrJerk;\n_eMoveCoordSystem := coord;\n_lrMoveVelFactor := lrVelFactor;\n_lrMoveAccFactor := lrAccFactor;\n_lrMoveJerkFactor := lrJerkFactor;\n\nIF (lrVelocity <= LREAL#0.0) OR (lrVelocity > _stGroupPathLimit.fVelMax) OR\n\t(lrAcceleration <= LREAL#0.0) OR (lrAcceleration > _stGroupPathLimit.fAccMax) OR\n\t(lrDeceleration <= LREAL#0.0) OR (lrDeceleration > _stGroupPathLimit.fDecMax) OR\n\t(lrJerk <= LREAL#0.0) OR (lrJerk > _stGroupPathLimit.fJerkMax) THEN\n\t_udiDynLimitErrorID := UDINT#3102;\n\tRETURN;\nEND_IF;\n\nIF _xManualAllowed AND NOT _xMotionCommandActive THEN\n\t_xLinearRequest := TRUE;\nELSE\n\t_xLinearRequest := FALSE;\nEND_IF;\n\nMoveLinear := _xLinearRequest OR fbMoveLinear.Active OR fbMoveLinear.Busy;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "MoveLinear",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/MoveLinear",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

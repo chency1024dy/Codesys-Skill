@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD Jog : BOOL\nVAR_INPUT\n\txForward: ARRAY[0..(SMC_RCNST.MAX_AXES - 1)] OF BOOL;\n\txBackward: ARRAY[0..(SMC_RCNST.MAX_AXES - 1)] OF BOOL;\n\trVelocityWithPath: REAL;\n\trVelFactorWithAxis: REAL;\n\tcoord: SMC_COORD_SYSTEM;\nEND_VAR\n",
+  "guid": "c1a93738-4f03-44e9-9e1e-8430f62e465d",
+  "implementation": "_xJogRequest := FALSE;\n_udiModeErrorID := UDINT#0;\n\nFOR _iAxis := INT#0 TO (UDINT_TO_INT(SMC_RCNST.MAX_AXES) - 1) DO\n\tIF xForward[_iAxis] AND xBackward[_iAxis] THEN\n\t\t_udiModeErrorID := UDINT#3007;\n\t\tRETURN;\n\tEND_IF;\nEND_FOR;\n\nIF (rVelocityWithPath <= REAL#0.0) OR (REAL_TO_LREAL(rVelocityWithPath) > _stGroupPathLimit.fVelMax) OR (rVelFactorWithAxis <= REAL#0.0) OR (rVelFactorWithAxis > REAL#1.0) THEN\n\t_udiDynLimitErrorID := UDINT#3102;\n\tRETURN;\nEND_IF;\n\n_aJogForward := xForward;\n_aJogBackward := xBackward;\n_rJogVelocity := rVelocityWithPath;\n_rJogVelFactor := rVelFactorWithAxis;\n_eJogCoordSystem := coord;\n\nIF _xManualAllowed AND NOT _xMotionCommandActive THEN\n\t_xJogRequest := TRUE;\nEND_IF;\n\nJog := _xJogRequest OR fbJog.Active OR fbJog.Busy;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Jog",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u624b\u52a8",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u624b\u52a8/Jog",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

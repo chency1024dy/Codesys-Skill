@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD StopJog\n",
+  "guid": "bb6a7d78-cb87-40df-8111-24431f85fa99",
+  "implementation": "_xJogRequest := FALSE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "StopJog",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u624b\u52a8",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u624b\u52a8/StopJog",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

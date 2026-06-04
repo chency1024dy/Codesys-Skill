@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Standby : BOOL\n",
+  "guid": "fb079517-a8bb-4f0f-bccb-bd9f68fa2d7c",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "Standby",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Standby",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

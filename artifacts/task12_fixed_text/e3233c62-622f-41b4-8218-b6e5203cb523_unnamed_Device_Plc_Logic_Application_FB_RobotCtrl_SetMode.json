@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetMode : BOOL\nVAR_INPUT\n\tiMode: INT;\nEND_VAR\n",
+  "guid": "e3233c62-622f-41b4-8218-b6e5203cb523",
+  "implementation": "SetMode := FALSE;\n_xModeChangeDenied := FALSE;\n_udiModeErrorID := UDINT#0;\n\nIF (iMode <> INT#0) AND (iMode <> INT#1) THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3000;\n\tRETURN;\nEND_IF;\n\nIF iMode = _iMode THEN\n\tSetMode := TRUE;\n\tRETURN;\nEND_IF;\n\nIF _xEmergencyStop THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3002;\n\tRETURN;\nEND_IF;\n\nIF _xAnyError OR fbGetGroupStatus.GroupErrorStop THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3003;\n\tRETURN;\nEND_IF;\n\nIF fbGetGroupStatus.GroupStopping OR fbGroupStop.Busy THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3004;\n\tRETURN;\nEND_IF;\n\nIF _xMotionCommandActive THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3005;\n\tRETURN;\nEND_IF;\n\nIF NOT fbGetGroupStatus.GroupStandby THEN\n\t_xModeChangeDenied := TRUE;\n\t_udiModeErrorID := UDINT#3006;\n\tRETURN;\nEND_IF;\n\n_iPendingMode := iMode;\n_xModeChangeRequest := TRUE;\nSetMode := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "SetMode",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u6a21\u5f0f/SetMode",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

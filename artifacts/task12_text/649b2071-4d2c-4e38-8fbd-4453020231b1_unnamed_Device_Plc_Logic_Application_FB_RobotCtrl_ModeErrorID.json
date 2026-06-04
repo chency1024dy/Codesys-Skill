@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ModeErrorID : UDINT\n",
+  "guid": "649b2071-4d2c-4e38-8fbd-4453020231b1",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "ModeErrorID",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/ModeErrorID",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

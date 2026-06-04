@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "b1c071b7-4398-4cb4-b17c-53168d30c994",
+  "implementation": "ProgramIndex := _iProgramIndex;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramIndex",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramIndex/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

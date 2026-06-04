@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetGroupPathLimit : BOOL\nVAR_INPUT\n\tstLimit: SMC_DYN_LIMITS;\nEND_VAR\n",
+  "guid": "10fbd2d4-b115-4ab2-a84a-124638a43883",
+  "implementation": "SetGroupPathLimit := FALSE;\n\nIF _xMotionCommandActive THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3104;\n\tRETURN;\nEND_IF;\n\nIF (stLimit.fVelMax <= LREAL#0.0) OR (stLimit.fAccMax <= LREAL#0.0) OR (stLimit.fDecMax <= LREAL#0.0) OR (stLimit.fJerkMax <= LREAL#0.0) THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3102;\n\tRETURN;\nEND_IF;\n\n_stGroupPathLimit := stLimit;\nIF _iMode = INT#0 THEN\n\t_stManualPathLimit := stLimit;\nELSE\n\t_stAutoPathLimit := stLimit;\nEND_IF;\n_xApplyDynLimitsError := FALSE;\n_udiDynLimitErrorID := UDINT#0;\n_xApplyDynLimitsRequest := TRUE;\nSetGroupPathLimit := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "SetGroupPathLimit",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236/SetGroupPathLimit",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

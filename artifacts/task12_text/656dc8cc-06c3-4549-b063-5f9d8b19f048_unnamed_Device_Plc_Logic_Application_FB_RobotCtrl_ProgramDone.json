@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramDone : BOOL\n",
+  "guid": "656dc8cc-06c3-4549-b063-5f9d8b19f048",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "ProgramDone",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramDone",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetGroupFactors : BOOL\nVAR_INPUT\n\tlrVelFactor: LREAL;\n\tlrAccFactor: LREAL;\n\tlrJerkFactor: LREAL;\n\tlrPathVelFactor: LREAL;\n\tlrPathAccFactor: LREAL;\n\tlrPathJerkFactor: LREAL;\nEND_VAR\n",
+  "guid": "2935bfe8-e9d7-4842-aa21-37ff31156706",
+  "implementation": "SetGroupFactors := FALSE;\n\nIF (lrVelFactor < LREAL#0.0) OR (lrVelFactor > LREAL#1.0) OR (lrPathVelFactor < LREAL#0.0) OR (lrPathVelFactor > LREAL#1.0) OR (lrAccFactor <= LREAL#0.0) OR (lrAccFactor > LREAL#1.0) OR (lrJerkFactor <= LREAL#0.0) OR (lrJerkFactor > LREAL#1.0) OR (lrPathAccFactor <= LREAL#0.0) OR (lrPathAccFactor > LREAL#1.0) OR (lrPathJerkFactor <= LREAL#0.0) OR (lrPathJerkFactor > LREAL#1.0) THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3103;\n\tRETURN;\nEND_IF;\n\n_lrGroupVelFactor := lrVelFactor;\n_lrGroupAccFactor := lrAccFactor;\n_lrGroupJerkFactor := lrJerkFactor;\n_lrGroupPathVelFactor := lrPathVelFactor;\n_lrGroupPathAccFactor := lrPathAccFactor;\n_lrGroupPathJerkFactor := lrPathJerkFactor;\n_xApplyDynLimitsError := FALSE;\n_udiDynLimitErrorID := UDINT#0;\n_xApplyDynLimitsRequest := TRUE;\nSetGroupFactors := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "SetGroupFactors",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236/SetGroupFactors",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

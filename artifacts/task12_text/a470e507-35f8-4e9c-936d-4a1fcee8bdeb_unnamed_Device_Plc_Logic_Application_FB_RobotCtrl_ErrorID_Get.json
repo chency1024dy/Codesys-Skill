@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "a470e507-35f8-4e9c-936d-4a1fcee8bdeb",
+  "implementation": "IF _udiDynLimitErrorID <> UDINT#0 THEN\n\tErrorID := UDINT_TO_DWORD(_udiDynLimitErrorID);\nELSIF _udiModeErrorID <> UDINT#0 THEN\n\tErrorID := UDINT_TO_DWORD(_udiModeErrorID);\nELSE\n\tErrorID := fbGetGroupError.GroupErrorID;\nEND_IF;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorID",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/ErrorID/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

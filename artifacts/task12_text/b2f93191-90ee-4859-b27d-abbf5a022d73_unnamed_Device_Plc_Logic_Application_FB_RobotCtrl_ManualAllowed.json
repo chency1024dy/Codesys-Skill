@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ManualAllowed : BOOL\n",
+  "guid": "b2f93191-90ee-4859-b27d-abbf5a022d73",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "ManualAllowed",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/ManualAllowed",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ResumeMotion : BOOL\n",
+  "guid": "0766316f-7d40-4da7-96e4-c04b506caac5",
+  "implementation": "_xPauseRequest := FALSE;\n_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xLinearRequest := FALSE;\n\nIF NOT _xCommandLocked THEN\n\t_xResumeRequest := TRUE;\nEND_IF;\n\nResumeMotion := _xResumeRequest OR fbGroupContinue.Busy;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "ResumeMotion",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u8fd0\u52a8/ResumeMotion",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

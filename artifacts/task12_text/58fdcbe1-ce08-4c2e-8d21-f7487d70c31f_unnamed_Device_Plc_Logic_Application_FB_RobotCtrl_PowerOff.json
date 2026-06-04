@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD PowerOff\n",
+  "guid": "58fdcbe1-ce08-4c2e-8d21-f7487d70c31f",
+  "implementation": "_xPowerRequest := FALSE;\n_xJogRequest := FALSE;\n_xPTPRequest := FALSE;\n_xLinearRequest := FALSE;\n_xPauseRequest := FALSE;\n_xResumeRequest := FALSE;\n_xProgramRun := FALSE;\n_xProgramActive := FALSE;\n_xProgramSegmentBusy := FALSE;\n\nIF fbGetGroupStatus.GroupMoving OR _xMotionCommandActive THEN\n\t_xStopRequest := TRUE;\nEND_IF;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "PowerOff",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7535\u6e90",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7535\u6e90/PowerOff",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

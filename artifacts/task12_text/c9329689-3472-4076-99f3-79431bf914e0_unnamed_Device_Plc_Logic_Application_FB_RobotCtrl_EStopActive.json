@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY EStopActive : BOOL\n",
+  "guid": "c9329689-3472-4076-99f3-79431bf914e0",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "EStopActive",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u9519\u8bef/EStopActive",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

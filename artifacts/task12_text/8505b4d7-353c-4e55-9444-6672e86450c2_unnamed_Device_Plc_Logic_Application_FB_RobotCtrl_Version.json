@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY Version : STRING(20)\n",
+  "guid": "8505b4d7-353c-4e55-9444-6672e86450c2",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "Version",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u6a21\u5f0f/Version",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY PowerStatus : BOOL\n",
+  "guid": "b3f78236-57dc-41d7-a59b-af83e26d10ec",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "PowerStatus",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/PowerStatus",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

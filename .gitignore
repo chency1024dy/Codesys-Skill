@@ -28,5 +28,6 @@ build/
 *.compileinfo
 *.librarycache
 *.bootinfo
+*.opt
+*.precompilecache
 *.projectarchive
-

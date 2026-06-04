@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY DynLimitErrorID : UDINT\n",
+  "guid": "f2040210-c859-4ae5-8214-c8de05230b9e",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "DynLimitErrorID",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/DynLimitErrorID",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

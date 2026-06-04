@@ -110,6 +110,26 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `artifacts\task10_build_broken.normalized.jsonl` and `artifacts\task10_fix_rebuild.normalized.jsonl`
   - Result: both contain 18 diagnostics dominated by library-manager stderr records and a localized null-reference automation/runtime diagnostic. In this `--noUI` ScriptEngine path, HCPWorks3 did not surface a separate ST parser diagnostic for the controlled token, so success is judged by exact patch reversal plus residual automation diagnostics matching the prior run.
 
+## Phase 12 Log
+- `python C:\Users\CHENCHANGYI\.codex\skills\.system\skill-creator\scripts\quick_validate.py skill-workspace\codesys-skill`
+  - Result: initially could not run because both available Python runtimes lacked `PyYAML`. Re-ran the official validator with `PyYAML` installed to a temporary directory via `PYTHONPATH`; result was `Skill is valid!`, and the temporary directory was removed.
+- `python -m unittest tests.test_host_scripts`
+  - Result: passed with 18 tests after packaging the skill.
+- `Start-Process powershell.exe -Verb RunAs -File artifacts\run_task12_skill_validation_elevated.ps1`
+  - Result: completed with `END success` in `artifacts\task12_skill_validation_runner.log` using scripts from `skill-workspace\codesys-skill\scripts`.
+- `artifacts\task12_tree.stdout.txt`
+  - Result: project tree report exists and identifies `Application`, `FB_RobotCtrl`, `ResumeMotion`, and textual-object markers.
+- `artifacts\task12_extract.stdout.txt` and `artifacts\task12_text`
+  - Result: textual extraction completed with `extracted_count: 129`.
+- `artifacts\task12_review.md`
+  - Result: read-only code review report exists with 3 findings tied to object paths.
+- `artifacts\task12_build.normalized.jsonl`
+  - Result: build diagnostics were captured and normalized. As in earlier phases, the noUI automation path reports library-manager stderr records and a localized null-reference diagnostic; this is recorded separately from the user's manual IDE compile result.
+- `artifacts\task12_patch_rebuild.stdout.txt`
+  - Result: safe patch created a project copy, applied exactly one replacement to `ResumeMotion`, and captured the build result. The original extracted `ResumeMotion` text does not contain `Codex Task 12 validation comment` or `THIS_IS_NOT_VALID_ST`.
+- `artifacts\task12_build_broken.normalized.jsonl` and `artifacts\task12_fix_rebuild.normalized.jsonl`
+  - Result: controlled broken and fixed copies were built through the packaged skill scripts. The fixed extraction contains `Codex Task 12 validation comment` and does not contain `THIS_IS_NOT_VALID_ST`.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.
@@ -121,3 +141,5 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - Task 8 complete: `review_project_code.py` produces a read-only Markdown review report from extracted textual objects.
 - Task 9 complete: archive, safe textual patch to a project copy, rebuild, and diagnostic capture are implemented and validated.
 - Task 10 complete: compile-error diagnosis rules are documented, controlled broken/fixed project copies are generated, and residual diagnostics are captured for comparison.
+- Task 11 complete: `skill-workspace/codesys-skill` packages the validated scripts, concise references, `SKILL.md`, and OpenAI UI metadata.
+- Task 12 complete: packaged skill scripts passed end-to-end validation against `PLCPrgDemo/RobotTest.project`, with noUI automation diagnostics captured separately from manual IDE compile status.

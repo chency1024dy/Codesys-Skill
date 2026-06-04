@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "c28922cc-026d-41c8-bc84-346fced12d18",
+  "implementation": "Disabled := fbGetGroupStatus.GroupDisabled;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Disabled",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u72b6\u6001/Disabled/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

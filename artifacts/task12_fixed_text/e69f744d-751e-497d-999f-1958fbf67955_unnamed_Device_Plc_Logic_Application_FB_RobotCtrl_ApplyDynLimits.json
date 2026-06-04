@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ApplyDynLimits : BOOL\n",
+  "guid": "e69f744d-751e-497d-999f-1958fbf67955",
+  "implementation": "ApplyDynLimits := FALSE;\n\nIF _xMotionCommandActive THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3104;\n\tRETURN;\nEND_IF;\n\n_xApplyDynLimitsRequest := TRUE;\n_xApplyDynLimitsError := FALSE;\n_udiDynLimitErrorID := UDINT#0;\nApplyDynLimits := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "ApplyDynLimits",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236/ApplyDynLimits",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

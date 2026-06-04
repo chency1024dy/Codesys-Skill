@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD RunProgram : BOOL\n",
+  "guid": "f03a11be-a4e5-49c1-943c-6f841e4c04fb",
+  "implementation": "IF (_iProgramCount > INT#0) AND _xAutoAllowed AND NOT _xProgramError AND NOT _xMotionCommandActive THEN\n\t_xProgramRun := TRUE;\nEND_IF;\n\nRunProgram := _xProgramRun OR _xProgramActive;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "RunProgram",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u7a0b\u5e8f/RunProgram",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "",
+  "guid": "fe7570be-3a0d-42fa-846d-62ddcfb12b40",
+  "implementation": "ProgramErrorID := _udiProgramErrorID;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "Get",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramErrorID",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramErrorID/Get",
+  "type": "792f2eb6-721e-4e64-ba20-bc98351056db"
+}

@@ -1,0 +1,2 @@
+{"kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "report_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12_review.md"}
+{"finding_count": 3, "kind": "end", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "report_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12_review.md", "textual_count": 129}

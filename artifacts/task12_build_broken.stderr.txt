@@ -1,0 +1,17 @@
+log4net:ERROR Failed to find configuration section 'log4net' in the application's .config file. Check your .config file for the <log4net> and <configSections> elements. The configuration section should look like: <section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler,log4net" />
+库管理器: Error: 不能打开库'#SM3_Robotics'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Robotics_Visu'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Transformation'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#Standard'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#BreakpointLogging'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#IODrvEtherCAT'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#IoStandard'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#3SLicense'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_Basic'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#SM3_CNC'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#hcfaPlcLib'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#CAA Device Diagnosis'.(原因:未将对象引用设置到对象的实例。)
+库管理器: Error: 不能打开库'#FMS'.(原因:未将对象引用设置到对象的实例。)
+Build: Text: C0: ------ 开始构建应用程序 Device.Application -------
+Build: Text: C0: 代码典型化...
+脚本消息: Error: 未将对象引用设置到对象的实例。

@@ -1,0 +1,8 @@
+{
+  "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12\\RobotTest_task12_patch.project",
+  "output_project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\artifacts\\task12\\RobotTest_task12_broken.project",
+  "target_guid": "0766316f-7d40-4da7-96e4-c04b506caac5",
+  "section": "implementation",
+  "old_text": "// Codex Task 12 validation comment",
+  "new_text": "THIS_IS_NOT_VALID_ST := ;"
+}

@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD SetAxisFactors : BOOL\nVAR_INPUT\n\tiAxis: INT;\n\tlrVelFactor: LREAL;\n\tlrAccFactor: LREAL;\n\tlrJerkFactor: LREAL;\nEND_VAR\n",
+  "guid": "aa39d1af-865c-4a17-b7e0-5a13400fba95",
+  "implementation": "SetAxisFactors := FALSE;\n\nIF _xMotionCommandActive THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3104;\n\tRETURN;\nEND_IF;\n\nIF (iAxis < INT#0) OR (iAxis > (UDINT_TO_INT(SMC_RCNST.MAX_AXES) - 1)) THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3101;\n\tRETURN;\nEND_IF;\n\nIF (lrVelFactor <= LREAL#0.0) OR (lrVelFactor > LREAL#1.0) OR (lrAccFactor <= LREAL#0.0) OR (lrAccFactor > LREAL#1.0) OR (lrJerkFactor <= LREAL#0.0) OR (lrJerkFactor > LREAL#1.0) THEN\n\t_xApplyDynLimitsError := TRUE;\n\t_udiDynLimitErrorID := UDINT#3101;\n\tRETURN;\nEND_IF;\n\n_aAxisVelFactors[iAxis] := lrVelFactor;\n_aAxisAccFactors[iAxis] := lrAccFactor;\n_aAxisJerkFactors[iAxis] := lrJerkFactor;\n_xApplyDynLimitsError := FALSE;\n_udiDynLimitErrorID := UDINT#0;\n_xApplyDynLimitsRequest := TRUE;\nSetAxisFactors := TRUE;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "SetAxisFactors",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u52a8\u6001\u9650\u5236/SetAxisFactors",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

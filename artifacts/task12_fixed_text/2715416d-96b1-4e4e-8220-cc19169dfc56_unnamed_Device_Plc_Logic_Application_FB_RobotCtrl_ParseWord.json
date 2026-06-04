@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD ParseWord : LREAL\nVAR_INPUT\n\tsLine: STRING(255);\n\tsWord: STRING(8);\nEND_VAR\nVAR\n\tiPos: INT;\n\tiLen: INT;\n\tsChar: STRING(1);\n\tsValue: STRING(32);\n\txStarted: BOOL;\nEND_VAR\n",
+  "guid": "2715416d-96b1-4e4e-8220-cc19169dfc56",
+  "implementation": "ParseWord := LREAL#0.0;\nsValue := '';\nxStarted := FALSE;\niPos := FIND(sLine, sWord);\n\nIF iPos = INT#0 THEN\n\tRETURN;\nEND_IF;\n\niLen := LEN(sLine);\niPos := iPos + LEN(sWord);\n\nWHILE iPos <= iLen DO\n\tsChar := MID(sLine, INT#1, iPos);\n\n\tIF (sChar = ' ') OR (sChar = ',') THEN\n\t\tIF xStarted THEN\n\t\t\tEXIT;\n\t\tEND_IF;\n\tELSIF (sChar = 'G') OR (sChar = 'X') OR (sChar = 'Y') OR (sChar = 'Z') OR (sChar = 'F') THEN\n\t\tEXIT;\n\tELSE\n\t\txStarted := TRUE;\n\t\tsValue := CONCAT(sValue, sChar);\n\tEND_IF;\n\n\tiPos := iPos + INT#1;\nEND_WHILE;\n\nIF LEN(sValue) > INT#0 THEN\n\tParseWord := STRING_TO_LREAL(sValue);\nEND_IF;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "ParseWord",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5185\u90e8\u5de5\u5177",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5185\u90e8\u5de5\u5177/ParseWord",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

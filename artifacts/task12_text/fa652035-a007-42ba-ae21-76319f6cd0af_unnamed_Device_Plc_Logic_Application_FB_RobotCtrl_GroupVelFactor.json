@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY GroupVelFactor : LREAL\n",
+  "guid": "fa652035-a007-42ba-ae21-76319f6cd0af",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "GroupVelFactor",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u52a8\u6001\u9650\u5236/GroupVelFactor",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}

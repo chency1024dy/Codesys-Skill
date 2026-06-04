@@ -1,0 +1,14 @@
+{
+  "declaration": "METHOD HasWord : BOOL\nVAR_INPUT\n\tsLine: STRING(255);\n\tsWord: STRING(8);\nEND_VAR\n",
+  "guid": "095a7f11-cf17-4ec6-a094-96bf1d9c02e8",
+  "implementation": "HasWord := FIND(sLine, sWord) > INT#0;",
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": true
+  },
+  "name": "HasWord",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5185\u90e8\u5de5\u5177",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u65b9\u6cd5/\u5185\u90e8\u5de5\u5177/HasWord",
+  "type": "f8a58466-d7f6-439f-bbb8-d4600e41d099"
+}

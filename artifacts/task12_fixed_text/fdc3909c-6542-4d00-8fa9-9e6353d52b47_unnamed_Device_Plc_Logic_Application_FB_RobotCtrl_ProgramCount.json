@@ -1,0 +1,14 @@
+{
+  "declaration": "PROPERTY ProgramCount : INT\n",
+  "guid": "fdc3909c-6542-4d00-8fa9-9e6353d52b47",
+  "implementation": null,
+  "kind": "textual_object",
+  "markers": {
+    "has_textual_declaration": true,
+    "has_textual_implementation": false
+  },
+  "name": "ProgramCount",
+  "parent_path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001",
+  "path": "<unnamed>/Device/Plc Logic/Application/FB_RobotCtrl/\u5c5e\u6027/\u7a0b\u5e8f\u72b6\u6001/ProgramCount",
+  "type": "5a3b8626-d3e9-4f37-98b5-66420063d91e"
+}
