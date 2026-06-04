@@ -63,5 +63,88 @@ class RunCodesysScriptMetadataTests(unittest.TestCase):
         self.assertEqual(payload["script_path"], expected_target)
 
 
+class OnlineScanTargetsTests(unittest.TestCase):
+    def test_online_scan_summary_reports_unavailable_entrypoint(self) -> None:
+        module = load_module("online_scan_targets", "scripts/codesys/online_scan_targets.py")
+
+        summary = module.scan_summary(None, [])
+
+        self.assertEqual(summary["kind"], "online_scan_summary")
+        self.assertFalse(summary["online_available"])
+        self.assertEqual(summary["target_count"], 0)
+
+    def test_online_scan_collects_targets_from_supported_method(self) -> None:
+        module = load_module("online_scan_targets", "scripts/codesys/online_scan_targets.py")
+
+        class FakeTarget:
+            name = "PLC_A"
+            address = "192.168.1.10"
+
+        class FakeOnline:
+            def scan_devices(self):
+                return [FakeTarget()]
+
+        targets = module.collect_targets(FakeOnline())
+
+        self.assertEqual(targets[0]["kind"], "online_target")
+        self.assertEqual(targets[0]["name"], "PLC_A")
+        self.assertEqual(targets[0]["address"], "192.168.1.10")
+
+
+class OnlineSessionControlTests(unittest.TestCase):
+    def test_online_session_parse_requires_explicit_action(self) -> None:
+        module = load_module("online_login_start_stop", "scripts/codesys/online_login_start_stop.py")
+
+        with self.assertRaises(ValueError):
+            module.parse_script_args(["online_login_start_stop.py"])
+
+    def test_online_session_summary_includes_action_and_target(self) -> None:
+        module = load_module("online_login_start_stop", "scripts/codesys/online_login_start_stop.py")
+
+        summary = module.session_summary(
+            "login",
+            success=False,
+            target="Application",
+            message="online entrypoint is unavailable",
+        )
+
+        self.assertEqual(summary["kind"], "online_session_summary")
+        self.assertEqual(summary["action"], "login")
+        self.assertFalse(summary["success"])
+        self.assertEqual(summary["target"], "Application")
+        self.assertIn("unavailable", summary["message"])
+
+    def test_online_session_prefers_online_application_handle(self) -> None:
+        module = load_module("online_login_start_stop", "scripts/codesys/online_login_start_stop.py")
+
+        class FakeProject:
+            active_application = object()
+
+        class FakeProjects:
+            primary = FakeProject()
+
+        class FakeOnlineApplication:
+            def __init__(self):
+                self.logged_in = False
+
+            def login(self):
+                self.logged_in = True
+
+        class FakeOnline:
+            def __init__(self):
+                self.online_application = FakeOnlineApplication()
+
+            def create_online_application(self, application):
+                return self.online_application
+
+        online = FakeOnline()
+
+        success, message = module.run_session_action(online, FakeProjects(), "login")
+
+        self.assertTrue(success)
+        self.assertEqual(message, "action executed")
+        self.assertTrue(online.online_application.logged_in)
+
+
 if __name__ == "__main__":
     unittest.main()

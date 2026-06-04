@@ -1,6 +1,3 @@
-from __future__ import annotations
-
-
 def safe_get(obj, name, default=None):
     try:
         return getattr(obj, name)
@@ -19,7 +16,7 @@ def safe_call(obj, name, default=None):
         return default
 
 
-def has_attr(obj, name) -> bool:
+def has_attr(obj, name):
     try:
         getattr(obj, name)
         return True
@@ -27,10 +24,14 @@ def has_attr(obj, name) -> bool:
         return False
 
 
+def is_callable(value):
+    return hasattr(value, "__call__")
+
+
 def first_supported_method(obj, names):
     for name in names:
         candidate = safe_get(obj, name)
-        if callable(candidate):
+        if is_callable(candidate):
             return name
     return None
 

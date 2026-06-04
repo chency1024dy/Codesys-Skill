@@ -1,0 +1,4 @@
+{"kind": "start", "workflow": "online_scan_targets"}
+{"gateway_count": 1, "gateway_methods": [], "kind": "online_gateway_summary", "online_available": true, "source_method": "gateways"}
+{"kind": "online_scan_summary", "online_available": true, "scan_methods": [], "target_count": 0}
+{"kind": "end", "target_count": 0, "workflow": "online_scan_targets"}

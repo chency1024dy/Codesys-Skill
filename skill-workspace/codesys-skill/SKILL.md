@@ -31,6 +31,14 @@ Use this skill to inspect, review, edit, and validate CODESYS 3.5 or HCPWorks3 P
 - Normalize diagnostics with `scripts/codesys/collect_build_messages.py`.
 - Review logic heuristically with `scripts/codesys/review_project_code.py`.
 - Archive, patch, and rebuild safely with `save_project_archive.py`, `patch_textual_code.py`, and `patch_and_rebuild.py`.
+- Scan available PLC targets with `scripts/codesys/online_scan_targets.py`.
+- Run explicit online session actions with `scripts/codesys/online_login_start_stop.py`.
+
+## Online Workflow Triggers
+
+- "scan available PLC targets"
+- "log in to the active application"
+- "start or stop the PLC from Codex"
 
 ## References
 
