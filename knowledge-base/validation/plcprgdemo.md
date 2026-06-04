@@ -130,6 +130,33 @@ Track every validation command and observed result for `PLCPrgDemo/RobotTest.pro
 - `artifacts\task12_build_broken.normalized.jsonl` and `artifacts\task12_fix_rebuild.normalized.jsonl`
   - Result: controlled broken and fixed copies were built through the packaged skill scripts. The fixed extraction contains `Codex Task 12 validation comment` and does not contain `THIS_IS_NOT_VALID_ST`.
 
+## Gap Closure Task 9 Release Candidate Log
+- Date: 2026-06-04
+- Project target: `C:\Users\CHENCHANGYI\Documents\Codex\Codesys_CLI\PLCPrgDemo\RobotTest.project`
+- `Copy-Item` from top-level `scripts/codesys/*.py` and `scripts/host/*.py` into `skill-workspace/codesys-skill/scripts/...`
+  - Result: packaged skill scripts were refreshed from the validated top-level scripts.
+- Python SHA256 parity check for `scripts/codesys` vs `skill-workspace/codesys-skill/scripts/codesys`, and `scripts/host` vs `skill-workspace/codesys-skill/scripts/host`
+  - Result: `PACKAGED_SCRIPT_PARITY_OK`; file lists and hashes match.
+- `python -m unittest tests.test_host_scripts tests.test_codesys_workflows`
+  - Result: passed with 52 tests.
+- `python -m py_compile` over all packaged `skill-workspace/codesys-skill/scripts/codesys/*.py` and `skill-workspace/codesys-skill/scripts/host/*.py`
+  - Result: all packaged scripts compiled successfully.
+- Artifact-level release checklist over prior elevated HCPWorks3 outputs
+  - Result: all required workflow evidence was present and machine-checked:
+    - tree analysis: `artifacts/plcprgdemo_tree.stdout.txt` contains a final `kind: end` record.
+    - text extraction: `artifacts/extract_text.stdout.txt` reports `extracted_count: 129`.
+    - build: `artifacts/build.stdout.txt` contains a `build_summary` record.
+    - safe patch and rebuild: `artifacts/task9_patch_rebuild.stdout.txt` contains a changed `patch_summary` for the copied project.
+    - online scan: `artifacts/online_scan.stdout.txt` reports `online_available: true` and `target_count: 0`.
+    - library listing: `artifacts/task5_library_references.stdout.txt` reports `reference_count: 13`.
+    - device topology export: `artifacts/task5_device_topology.stdout.txt` reports `device_count: 9` and `connector_count: 20`.
+    - project compare: `artifacts/task6_compare.stdout.txt` reports `differences_detected: false` for self-compare.
+    - task configuration export: `artifacts/task7_task_configuration.stdout.txt` reports `task_count: 2`.
+- `python C:\Users\CHENCHANGYI\.codex\skills\.system\skill-creator\scripts\quick_validate.py skill-workspace\codesys-skill`
+  - Result: the default Python runtime lacked `PyYAML`, so `PyYAML` was installed to a temporary `.tmp_pyyaml_task9` directory, the validator was run with `PYTHONPATH` pointing at that directory, and the temporary directory was deleted. Validator output: `Skill is valid!`.
+- Current non-elevated terminal note
+  - Result: HCPWorks3 direct relaunch was not repeated from this terminal because this executable requires elevated PowerShell (`WinError 740` was previously observed and Task 8's wrapper now checks for elevation up front). This release candidate therefore uses existing elevated HCPWorks3 artifacts plus local parity, regression, compile, and skill-structure checks as Task 9 evidence.
+
 ## Phase 1 Outcome
 - Task 1 complete: knowledge-base skeleton committed.
 - Task 2 complete: official CLI and scripting references committed.

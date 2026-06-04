@@ -85,12 +85,14 @@ def main() -> int:
     parser = build_parser()
     args = parser.parse_args()
 
+    script_path = str(Path(args.script).resolve())
     command = build_command(args)
     payload = {
         "command": command,
         "timeout_seconds": args.timeout_seconds,
         "stdout_path": args.stdout,
         "stderr_path": args.stderr,
+        "script_path": script_path,
     }
 
     if args.dry_run:
@@ -119,6 +121,7 @@ def main() -> int:
             "status": "timeout",
             "timeout_seconds": args.timeout_seconds,
             "command": command,
+            "script_path": script_path,
         }
         print(json.dumps(error_payload, indent=2), file=sys.stderr)
         return 124
@@ -126,6 +129,7 @@ def main() -> int:
         error_payload = {
             "status": "launch_error",
             "command": command,
+            "script_path": script_path,
             "error": str(exc),
         }
         print(json.dumps(error_payload, indent=2), file=sys.stderr)
@@ -144,6 +148,7 @@ def main() -> int:
             "status": "process_failed",
             "returncode": completed.returncode,
             "command": command,
+            "script_path": script_path,
         }
         print(json.dumps(error_payload, indent=2), file=sys.stderr)
         return completed.returncode
