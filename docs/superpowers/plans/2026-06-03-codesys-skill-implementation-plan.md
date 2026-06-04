@@ -764,7 +764,7 @@ Expected: commit succeeds.
 - Create: `skill-workspace/codesys-skill/scripts/host/*.py`
 - Create: `skill-workspace/codesys-skill/scripts/codesys/*.py`
 
-- [ ] **Step 1: Initialize skill**
+- [x] **Step 1: Initialize skill**
 
 Use the skill creator initialization script if available in the current Codex environment. Create the skill name exactly:
 
@@ -778,7 +778,7 @@ Include resources:
 scripts,references
 ```
 
-- [ ] **Step 2: Write `SKILL.md` frontmatter**
+- [x] **Step 2: Write `SKILL.md` frontmatter**
 
 Use exactly:
 
@@ -789,7 +789,7 @@ description: Work with CODESYS 3.5 and HCPWorks3 PLC projects through official C
 ---
 ```
 
-- [ ] **Step 3: Write concise skill workflow**
+- [x] **Step 3: Write concise skill workflow**
 
 `SKILL.md` must contain:
 
@@ -805,13 +805,13 @@ description: Work with CODESYS 3.5 and HCPWorks3 PLC projects through official C
 9. Probe API support before using version-specific methods.
 ```
 
-- [ ] **Step 4: Copy stable scripts and references**
+- [x] **Step 4: Copy stable scripts and references**
 
 Copy only validated scripts from `scripts/` into `skill-workspace/codesys-skill/scripts/`.
 
 Convert knowledge-base docs into concise skill references.
 
-- [ ] **Step 5: Commit skill package**
+- [x] **Step 5: Commit skill package**
 
 Run:
 

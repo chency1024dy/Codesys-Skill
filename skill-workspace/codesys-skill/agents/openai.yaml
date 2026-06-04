@@ -1,0 +1,4 @@
+interface:
+  display_name: "CODESYS Skill"
+  short_description: "Automate CODESYS and HCPWorks3 PLC project workflows"
+  default_prompt: "Use $codesys-skill to inspect, review, edit, and validate a CODESYS or HCPWorks3 PLC project."
