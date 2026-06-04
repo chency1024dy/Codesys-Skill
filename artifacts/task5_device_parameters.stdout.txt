@@ -1,0 +1,3 @@
+{"kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "export_device_parameters"}
+{"kind": "device_parameter_summary", "parameter_count": 0}
+{"kind": "end", "parameter_count": 0, "workflow": "export_device_parameters"}

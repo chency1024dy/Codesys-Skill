@@ -146,5 +146,81 @@ class OnlineSessionControlTests(unittest.TestCase):
         self.assertTrue(online.online_application.logged_in)
 
 
+class LibraryInspectionTests(unittest.TestCase):
+    def test_library_reference_record_marks_placeholders(self) -> None:
+        module = load_module("list_library_references", "scripts/codesys/list_library_references.py")
+
+        class FakeLibrary:
+            name = "Standard"
+            version = "3.5.17.0"
+            namespace = "Standard"
+            is_placeholder = False
+            is_managed = True
+
+        record = module.library_reference_record(FakeLibrary(), "Application/Library Manager", 0)
+
+        self.assertEqual(record["kind"], "library_reference")
+        self.assertEqual(record["name"], "Standard")
+        self.assertEqual(record["version"], "3.5.17.0")
+        self.assertFalse(record["placeholder"])
+        self.assertTrue(record["resolved"])
+
+    def test_placeholder_summary_counts_unresolved_placeholders(self) -> None:
+        module = load_module("check_library_placeholders", "scripts/codesys/check_library_placeholders.py")
+
+        records = [
+            {"kind": "library_placeholder", "resolved": False},
+            {"kind": "library_placeholder", "resolved": True},
+        ]
+
+        summary = module.placeholder_summary(records)
+
+        self.assertEqual(summary["kind"], "library_placeholder_summary")
+        self.assertEqual(summary["placeholder_count"], 2)
+        self.assertEqual(summary["unresolved_count"], 1)
+
+
+class DeviceInspectionTests(unittest.TestCase):
+    def test_device_topology_record_includes_marker_flags(self) -> None:
+        module = load_module("export_device_topology", "scripts/codesys/export_device_topology.py")
+
+        class FakeDevice:
+            guid = "guid-device"
+            type = "device-type"
+            is_device = True
+
+            def get_name(self):
+                return "Device"
+
+        record = module.device_record(FakeDevice(), "Device", "", 0)
+
+        self.assertEqual(record["kind"], "device_node")
+        self.assertEqual(record["name"], "Device")
+        self.assertTrue(record["markers"]["is_device"])
+
+    def test_device_parameter_record_reads_id_name_and_value(self) -> None:
+        module = load_module("export_device_parameters", "scripts/codesys/export_device_parameters.py")
+
+        class FakeParameter:
+            id = 1000
+            name = "Baudrate"
+            value = "115200"
+
+        record = module.parameter_record(FakeParameter(), "Device", 0)
+
+        self.assertEqual(record["kind"], "device_parameter")
+        self.assertEqual(record["id"], 1000)
+        self.assertEqual(record["name"], "Baudrate")
+        self.assertEqual(record["value"], "115200")
+
+    def test_io_mapping_summary_reports_absent_mappings(self) -> None:
+        module = load_module("export_io_mapping", "scripts/codesys/export_io_mapping.py")
+
+        summary = module.io_mapping_summary([])
+
+        self.assertEqual(summary["kind"], "io_mapping_summary")
+        self.assertEqual(summary["mapping_count"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

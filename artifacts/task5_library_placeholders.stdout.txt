@@ -1,0 +1,3 @@
+{"kind": "start", "project_path": "C:\\Users\\CHENCHANGYI\\Documents\\Codex\\Codesys_CLI\\PLCPrgDemo\\RobotTest.project", "workflow": "check_library_placeholders"}
+{"kind": "library_placeholder_summary", "placeholder_count": 0, "unresolved_count": 0}
+{"kind": "end", "placeholder_count": 0, "workflow": "check_library_placeholders"}
