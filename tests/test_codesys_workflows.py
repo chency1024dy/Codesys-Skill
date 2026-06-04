@@ -361,5 +361,96 @@ class TaskAndSecurityWorkflowTests(unittest.TestCase):
         self.assertFalse(confirmed)
 
 
+class GenerationAndReleaseWorkflowTests(unittest.TestCase):
+    def test_create_pou_parse_requires_source_output_container_and_name(self) -> None:
+        module = load_module("create_pou", "scripts/codesys/create_pou.py")
+
+        with self.assertRaises(ValueError):
+            module.parse_script_args(["create_pou.py", "Demo.project", "Demo_copy.project", "Application"])
+
+    def test_create_pou_parse_rejects_in_place_output(self) -> None:
+        module = load_module("create_pou", "scripts/codesys/create_pou.py")
+
+        with self.assertRaises(ValueError):
+            module.parse_script_args(["create_pou.py", "Demo.project", "Demo.project", "Application", "NewPou"])
+
+    def test_creation_summary_includes_created_object_metadata(self) -> None:
+        module = load_module("create_pou", "scripts/codesys/create_pou.py")
+
+        summary = module.creation_summary(
+            "pou",
+            "Demo.project",
+            "Demo_copy.project",
+            "Application",
+            "NewPou",
+            supported=True,
+            success=True,
+            created_path="Application/NewPou",
+            created_guid="guid-pou",
+            message="created",
+        )
+
+        self.assertEqual(summary["kind"], "object_creation_summary")
+        self.assertEqual(summary["object_kind"], "pou")
+        self.assertEqual(summary["object_name"], "NewPou")
+        self.assertEqual(summary["created_path"], "Application/NewPou")
+        self.assertEqual(summary["created_guid"], "guid-pou")
+        self.assertTrue(summary["success"])
+
+    def test_create_gvl_summary_uses_object_kind(self) -> None:
+        module = load_module("create_gvl", "scripts/codesys/create_gvl.py")
+
+        summary = module.creation_summary(
+            "gvl",
+            "Demo.project",
+            "Demo_copy.project",
+            "Application",
+            "NewGVL",
+            supported=False,
+            success=False,
+            message="creation API is unavailable",
+        )
+
+        self.assertEqual(summary["kind"], "object_creation_summary")
+        self.assertEqual(summary["object_kind"], "gvl")
+        self.assertFalse(summary["supported"])
+        self.assertIn("unavailable", summary["message"])
+
+    def test_create_dut_summary_uses_object_kind(self) -> None:
+        module = load_module("create_dut", "scripts/codesys/create_dut.py")
+
+        summary = module.creation_summary(
+            "dut",
+            "Demo.project",
+            "Demo_copy.project",
+            "Application",
+            "NewDUT",
+            supported=True,
+            success=False,
+            message="failed",
+        )
+
+        self.assertEqual(summary["kind"], "object_creation_summary")
+        self.assertEqual(summary["object_kind"], "dut")
+        self.assertFalse(summary["success"])
+
+    def test_export_docs_summary_reports_artifacts(self) -> None:
+        module = load_module("export_docs", "scripts/codesys/export_docs.py")
+
+        summary = module.export_docs_summary(
+            "Demo.project",
+            "artifacts/docs",
+            supported=True,
+            success=True,
+            artifacts=["artifacts/docs/index.html"],
+            message="exported",
+        )
+
+        self.assertEqual(summary["kind"], "documentation_export_summary")
+        self.assertEqual(summary["output_dir"], "artifacts/docs")
+        self.assertEqual(summary["artifact_count"], 1)
+        self.assertTrue(summary["success"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -26,6 +26,10 @@
 - 在修改前归档备份项目
 - 对文本代码进行补丁修改并重新构建
 - 辅助编译错误诊断与修复循环
+- 扫描在线 PLC 目标并执行显式在线会话动作
+- 检查库引用、设备拓扑、参数和 I/O 映射
+- 对比项目并导出 PLCopenXML、原生对象、运行时文件和文档
+- 在项目副本中创建 POU、GVL 和 DUT 对象
 
 ## 适用对象
 
@@ -79,6 +83,9 @@ skill-workspace/codesys-skill
 - “构建这个应用并总结编译错误”
 - “修改这个 POU，另存副本后重新构建”
 - “在 IDE 里打开这个 HCPWorks3 项目”
+- “扫描可用 PLC 目标”
+- “对比这两个项目并导出发布产物”
+- “在项目副本中创建一个新的 POU”
 
 这个 skill 的核心行为由 `SKILL.md` 约束，主要包括：
 
@@ -87,6 +94,52 @@ skill-workspace/codesys-skill
 3. 在修改前先做只读分析
 4. 修改前先归档备份
 5. 修改后重建并报告诊断结果
+
+## 脚本示例
+
+下面这些示例统一通过主机侧启动器执行，这样路径、profile、stdout 捕获以及可选 no-UI 行为都保持一致。
+
+```powershell
+$exe = "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe"
+$project = "PLCPrgDemo\RobotTest.project"
+```
+
+扫描可用 PLC 目标：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/online_scan_targets.py --stdout artifacts/online_scan.jsonl --timeout-seconds 120
+```
+
+检查库依赖和占位符：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/list_library_references.py --scriptargs $project --stdout artifacts/library_refs.jsonl --timeout-seconds 120
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/check_library_placeholders.py --scriptargs $project --stdout artifacts/library_placeholders.jsonl --timeout-seconds 120
+```
+
+导出 I/O 映射：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/export_io_mapping.py --scriptargs $project --stdout artifacts/io_mapping.jsonl --timeout-seconds 120
+```
+
+对比两个项目：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/compare_projects.py --scriptargs '"left.project" "right.project"' --stdout artifacts/project_compare.jsonl --timeout-seconds 120
+```
+
+导出发布用运行时产物：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/export_runtime_files.py --scriptargs '"PLCPrgDemo\RobotTest.project" "artifacts\runtime"' --stdout artifacts/runtime_export.jsonl --timeout-seconds 180
+```
+
+在项目副本中创建新的 POU：
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/create_pou.py --scriptargs '"PLCPrgDemo\RobotTest.project" "artifacts\RobotTest_with_pou.project" "<unnamed>/Device/Plc Logic/Application" "CODX_NewPou" "program"' --stdout artifacts/create_pou.jsonl --timeout-seconds 180
+```
 
 ## 主要能力
 

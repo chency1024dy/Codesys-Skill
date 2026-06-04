@@ -33,12 +33,25 @@ Use this skill to inspect, review, edit, and validate CODESYS 3.5 or HCPWorks3 P
 - Archive, patch, and rebuild safely with `save_project_archive.py`, `patch_textual_code.py`, and `patch_and_rebuild.py`.
 - Scan available PLC targets with `scripts/codesys/online_scan_targets.py`.
 - Run explicit online session actions with `scripts/codesys/online_login_start_stop.py`.
+- Inspect library dependencies with `list_library_references.py` and `check_library_placeholders.py`.
+- Inspect device topology, parameters, and I/O mapping with `export_device_topology.py`, `export_device_parameters.py`, and `export_io_mapping.py`.
+- Run project lifecycle import/export with `create_project.py`, `open_project_archive.py`, `compare_projects.py`, `export_plcopenxml.py`, `import_plcopenxml.py`, `export_native_objects.py`, and `export_runtime_files.py`.
+- Export task/security metadata with `export_task_configuration.py`, `export_project_permissions.py`, `export_project_users.py`, and `manage_device_users.py`.
+- Create copied-project POU/GVL/DUT objects with `create_pou.py`, `create_gvl.py`, and `create_dut.py`.
+- Export generated project documentation with `export_docs.py`.
 
 ## Online Workflow Triggers
 
 - "scan available PLC targets"
 - "log in to the active application"
 - "start or stop the PLC from Codex"
+
+## Generation and Release Workflow Triggers
+
+- "create a POU/GVL/DUT in a copied project"
+- "generate project documentation"
+- "export runtime artifacts for release"
+- "compare these two CODESYS projects"
 
 ## References
 

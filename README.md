@@ -26,6 +26,10 @@ Current workflows include:
 - archiving projects before modification
 - patching textual code and rebuilding
 - guiding compile-error diagnosis and repair loops
+- scanning online PLC targets and controlling explicit online sessions
+- inspecting library references, device topology, parameters, and I/O mappings
+- comparing projects and exporting PLCopenXML, native, runtime, and documentation artifacts
+- creating POU, GVL, and DUT objects in copied projects
 
 ## Who This Is For
 
@@ -81,6 +85,9 @@ Typical requests include:
 - "Build this application and summarize compiler errors"
 - "Patch this POU, save to a copy, and rebuild"
 - "Open this HCPWorks3 project in the IDE"
+- "Scan available PLC targets"
+- "Compare these two projects and export release artifacts"
+- "Create a new POU in a copied project"
 
 The skill is grounded in `SKILL.md`, which directs Codex to:
 
@@ -89,6 +96,52 @@ The skill is grounded in `SKILL.md`, which directs Codex to:
 3. use read-only analysis before making changes
 4. archive before modification
 5. rebuild and report diagnostics after edits
+
+## Script Examples
+
+These examples use the host launcher so paths, profile handling, stdout capture, and optional no-UI execution stay consistent.
+
+```powershell
+$exe = "C:\Program Files\HCPWorks3_V1.3.0\CODESYS\Common\HCPWorks3.exe"
+$project = "PLCPrgDemo\RobotTest.project"
+```
+
+Scan available PLC targets:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/online_scan_targets.py --stdout artifacts/online_scan.jsonl --timeout-seconds 120
+```
+
+Inspect library dependencies and placeholders:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/list_library_references.py --scriptargs $project --stdout artifacts/library_refs.jsonl --timeout-seconds 120
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/check_library_placeholders.py --scriptargs $project --stdout artifacts/library_placeholders.jsonl --timeout-seconds 120
+```
+
+Export I/O mapping:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/export_io_mapping.py --scriptargs $project --stdout artifacts/io_mapping.jsonl --timeout-seconds 120
+```
+
+Compare two projects:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/compare_projects.py --scriptargs '"left.project" "right.project"' --stdout artifacts/project_compare.jsonl --timeout-seconds 120
+```
+
+Export runtime artifacts for release:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/export_runtime_files.py --scriptargs '"PLCPrgDemo\RobotTest.project" "artifacts\runtime"' --stdout artifacts/runtime_export.jsonl --timeout-seconds 180
+```
+
+Create a new POU in a copied project:
+
+```powershell
+python scripts/host/run_codesys_script.py --exe $exe --script scripts/codesys/create_pou.py --scriptargs '"PLCPrgDemo\RobotTest.project" "artifacts\RobotTest_with_pou.project" "<unnamed>/Device/Plc Logic/Application" "CODX_NewPou" "program"' --stdout artifacts/create_pou.jsonl --timeout-seconds 180
+```
 
 ## Main Capabilities
 
