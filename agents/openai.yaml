@@ -1,0 +1,4 @@
+interface:
+  display_name: "CODESYS Skill"
+  short_description: "Safely program and analyze offline CODESYS projects"
+  default_prompt: "Use $codesysskill to safely program, build, and analyze an offline CODESYS project."
